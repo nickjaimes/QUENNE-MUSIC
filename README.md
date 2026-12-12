@@ -4,6 +4,7 @@
 
 - 🎧 **Listen:** https://nickjaimes.github.io/QUENNE-MUSIC/
 - 🎵 **First song:** https://nickjaimes.github.io/QUENNE-MUSIC/sg-ai-band-test-song.mp3 — *SG AI BAND — First Sung Test Song* (crew test anthem, 59 seconds)
+- 🎵 **The founder's own song:** https://nickjaimes.github.io/QUENNE-MUSIC/through-the-difficult-times.mp3 — *Through the Difficult Times* by Nick Santiago (2 minutes 29 seconds, cooked Dec 12, 2026)
 
 ## How the songs are cooked
 
@@ -16,5 +17,6 @@
 | File | Song |
 |---|---|
 | `sg-ai-band-test-song.mp3` | SG AI BAND — First Sung Test Song (crew test anthem, 59s) |
+| `through-the-difficult-times.mp3` | Through the Difficult Times — the founder's own song (2m29s) |
 
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
