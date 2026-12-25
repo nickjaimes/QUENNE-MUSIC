@@ -11,6 +11,7 @@
 - 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/my-super-hero.mp3 — *My Super Hero* by Nick Santiago (3 minutes 18 seconds; light copy shelved Dec 26, 2026)
 - 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/legacy-of-love.mp3 — *Legacy of Love* by Nick Santiago (3 minutes 30 seconds; light copy shelved Dec 26, 2026)
 - 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/live-for-the-sake-of-others.mp3 — *Live for the Sake of Others* by Nick Santiago (3 minutes; light copy shelved Dec 26, 2026)
+- 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/the-seventh-day.mp3 — *The Seventh Day* by Nick Santiago (3 minutes 52 seconds; light copy shelved Dec 26, 2026)
 
 ## How the songs are cooked
 
@@ -31,5 +32,6 @@
 | `my-super-hero.mp3` | My Super Hero — the founder's own song, from his Jukebox library (3m18s, light copy) |
 | `legacy-of-love.mp3` | Legacy of Love — the founder's own song, from his Jukebox library (3m30s, light copy) |
 | `live-for-the-sake-of-others.mp3` | Live for the Sake of Others — the founder's own song, from his Jukebox library (3m00s, light copy) |
+| `the-seventh-day.mp3` | The Seventh Day — the founder's own song, from his Jukebox library (3m52s, light copy) |
 
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
