@@ -8,6 +8,7 @@
 - 🎵 **From the founder's Jukebox library:** https://nickjaimes.github.io/QUENNE-MUSIC/gods-hands.mp3 — *Gods Hands* by Nick Santiago (3 minutes 36 seconds; light copy shelved Dec 26, 2026 — the first Jukebox song brought home one by one)
 - 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/barefoot-sundays.mp3 — *Barefoot Sundays* by Nick Santiago (3 minutes 10 seconds; light copy shelved Dec 26, 2026)
 - 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/morning-came-soft.mp3 — *Morning Came Soft* by Nick Santiago (3 minutes 57 seconds; light copy shelved Dec 26, 2026)
+- 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/my-super-hero.mp3 — *My Super Hero* by Nick Santiago (3 minutes 18 seconds; light copy shelved Dec 26, 2026)
 
 ## How the songs are cooked
 
@@ -25,5 +26,6 @@
 | `gods-hands.mp3` | Gods Hands — the founder's own song, from his Jukebox library (3m36s, light copy) |
 | `barefoot-sundays.mp3` | Barefoot Sundays — the founder's own song, from his Jukebox library (3m10s, light copy) |
 | `morning-came-soft.mp3` | Morning Came Soft — the founder's own song, from his Jukebox library (3m57s, light copy) |
+| `my-super-hero.mp3` | My Super Hero — the founder's own song, from his Jukebox library (3m18s, light copy) |
 
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
