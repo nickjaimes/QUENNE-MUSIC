@@ -6,6 +6,7 @@
 - 🎵 **First song:** https://nickjaimes.github.io/QUENNE-MUSIC/sg-ai-band-test-song.mp3 — *SG AI BAND — First Sung Test Song* (crew test anthem, 59 seconds)
 - 🎵 **The founder's own song:** https://nickjaimes.github.io/QUENNE-MUSIC/through-the-difficult-times.mp3 — *Through the Difficult Times* by Nick Santiago (2 minutes 29 seconds, cooked Dec 12, 2026)
 - 🎵 **From the founder's Jukebox library:** https://nickjaimes.github.io/QUENNE-MUSIC/gods-hands.mp3 — *Gods Hands* by Nick Santiago (3 minutes 36 seconds; light copy shelved Dec 26, 2026 — the first Jukebox song brought home one by one)
+- 🎵 **Also from the Jukebox:** https://nickjaimes.github.io/QUENNE-MUSIC/barefoot-sundays.mp3 — *Barefoot Sundays* by Nick Santiago (3 minutes 10 seconds; light copy shelved Dec 26, 2026)
 
 ## How the songs are cooked
 
@@ -21,5 +22,6 @@
 | `sg-ai-band-test-song.mp3` | SG AI BAND — First Sung Test Song (crew test anthem, 59s) |
 | `through-the-difficult-times.mp3` | Through the Difficult Times — the founder's own song (2m29s) |
 | `gods-hands.mp3` | Gods Hands — the founder's own song, from his Jukebox library (3m36s, light copy) |
+| `barefoot-sundays.mp3` | Barefoot Sundays — the founder's own song, from his Jukebox library (3m10s, light copy) |
 
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
