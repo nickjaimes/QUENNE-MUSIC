@@ -37,4 +37,6 @@
 | `prayer.mp3` | Prayer — the founder's own song, from his Jukebox library (4m20s, light copy) |
 | `our-father.mp3` | Our Father — the founder's own song, from his Jukebox library (4m18s, light copy) |
 
+| `temples-of-fire.mp3` | Temples of Fire — the founder's own song, from his Jukebox library (3m45s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
