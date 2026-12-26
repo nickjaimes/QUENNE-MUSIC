@@ -118,4 +118,7 @@
 | `march-forward.mp3` | March Forward — the founder's own song, from his Jukebox library (4m04s, light copy) |
 | `rose-garden.mp3` | Rose Garden — the founder's own song, from his Jukebox library (3m48s, light copy) |
 
+| `asa-ka-karon.mp3` | Asa Ka Karon — the founder's own song, from his Jukebox library (4m22s, light copy) |
+| `idad-singkwenta.mp3` | Idad Singkwenta — the founder's own song, from his Jukebox library (3m52s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
