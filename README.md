@@ -50,4 +50,6 @@
 
 | `ikaw-ang-dahilan.mp3` | Ikaw ang Dahilan — the founder's own song, from his Jukebox library (4m17s, light copy) |
 
+| `natures-fury.mp3` | Nature's Fury — the founder's own song, from his Jukebox library (2m48s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
