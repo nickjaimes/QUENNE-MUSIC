@@ -65,6 +65,65 @@
 
   html,body{overflow-x:clip;}
   audio{max-width:100%;}
+
+  .room{margin-top:44px;}
+  .roomhead{
+    background:linear-gradient(120deg,var(--navy2),var(--navy));
+    border:2px solid var(--gold);border-radius:12px;
+    color:var(--gold);font-size:26px;letter-spacing:2px;
+    padding:16px 14px;margin-bottom:6px;font-weight:bold;
+  }
+  .roomjp{display:block;font-size:17px;color:var(--paper);letter-spacing:1px;margin-top:4px;font-weight:normal;}
+  .roomcount{display:block;font-size:14px;color:#b9b29a;letter-spacing:0;margin-top:4px;font-weight:normal;}
+  .roomnav{margin:18px 0 4px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+  .roomnav a{
+    background:var(--navy2);color:var(--gold-light);border:1px solid var(--gold);
+    border-radius:999px;padding:10px 14px;font-size:15px;text-decoration:none;font-weight:bold;
+  }
+  .roomnav a:hover{background:var(--gold);color:#0a1230;}
+  .tools{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
+  #searchBox{
+    flex:1 1 260px;max-width:430px;padding:14px 16px;font-size:18px;border-radius:12px;
+    border:2px solid var(--gold);background:#fff;color:#1a1a2e;font-family:inherit;
+  }
+  #favChip{
+    padding:14px 18px;font-size:18px;font-weight:bold;border-radius:12px;cursor:pointer;
+    background:var(--navy2);color:var(--gold-light);border:2px solid var(--gold);font-family:inherit;
+  }
+  #favChip.on{background:#c0392b;color:#fff;border-color:#c0392b;}
+  .fav{
+    margin-top:12px;width:52px;height:52px;border-radius:50%;cursor:pointer;
+    font-size:26px;line-height:1;background:transparent;color:var(--gold);
+    border:2px solid var(--gold);
+  }
+  .fav.on{background:#c0392b;color:#fff;border-color:#c0392b;}
+  .startlist{display:flex;flex-direction:column;gap:10px;margin-top:14px;}
+  .startbtn{
+    text-align:left;padding:16px;font-size:19px;border-radius:12px;cursor:pointer;
+    background:rgba(212,175,55,.12);color:var(--paper);border:1px solid var(--gold);font-family:inherit;
+  }
+  .startbtn:hover{background:var(--gold);color:#0a1230;}
+  .startnum{color:var(--gold);font-weight:bold;margin-right:8px;}
+  .startbtn:hover .startnum{color:#0a1230;}
+  #playerbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:98;
+    background:linear-gradient(120deg,var(--navy2),var(--navy));
+    border-top:3px solid var(--gold);color:var(--paper);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    box-shadow:0 -6px 24px rgba(0,0,0,.55);text-align:center;
+  }
+  #pb-title{font-size:19px;font-weight:bold;color:var(--gold-light);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px;}
+  .pb-row{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;}
+  .pb-btn{
+    width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);cursor:pointer;
+    background:var(--navy);color:var(--gold);font-size:24px;line-height:1;
+  }
+  .pb-btn.main{background:var(--gold);color:#0a1230;font-size:26px;}
+  #pb-seek{flex:1 1 160px;max-width:340px;height:28px;accent-color:var(--gold);cursor:pointer;}
+  .pb-time{font-size:16px;min-width:44px;color:var(--paper);}
+  .pb-sleep{font-size:16px;color:var(--paper);}
+  #pb-timer{font-size:16px;padding:8px;border-radius:8px;border:1px solid var(--gold);background:#fff;color:#1a1a2e;font-family:inherit;}
+  body{padding-bottom:170px;}
 </style>
 </head>
 <body>
@@ -80,768 +139,1150 @@
   <button id="playAllBtn" style="display:block;width:100%;margin:14px 0 8px;padding:18px 10px;font-size:1.25rem;font-weight:bold;background:#f2b134;color:#0b1e3a;border:none;border-radius:14px;cursor:pointer;">&#9654; PLAY ALL SONGS &mdash; ONE AFTER ANOTHER</button>
   <button id="repeatBtn" style="display:block;width:100%;margin:0 0 8px;padding:18px 10px;font-size:1.25rem;font-weight:bold;background:#2fd4c4;color:#0b1e3a;border:none;border-radius:14px;cursor:pointer;">&#128257; REPEAT ALL &mdash; AGAIN AND AGAIN</button>
   <p style="text-align:center;margin:4px 0 10px;">Or tap any song below to play just that one song.</p>
-                                                                                                                                    <section class="song">
-      <h2 style="color:#ff5722">From the Ashes We Rise</h2>
-      <audio controls preload="metadata" src="from-the-ashes-we-rise.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#00e676">Guardian of Tomorrow</h2>
-      <audio controls preload="metadata" src="guardian-of-tomorrow.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#fdd835">NORYEL Is Born</h2>
-      <audio controls preload="metadata" src="noryel-is-born.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#d81b60">Maryjane and Noryel</h2>
-      <audio controls preload="metadata" src="maryjane-and-noryel.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#29b6f6">This Is My Life</h2>
-      <audio controls preload="metadata" src="this-is-my-life.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffa726">これが私の人生</h2>
-      <audio controls preload="metadata" src="kore-ga-watashi-no-jinsei.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#bcaaa4">Stand Forward (Third Version)</h2>
-      <audio controls preload="metadata" src="stand-forward-third-version.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#fff176">Ikot ng Buhay</h2>
-      <audio controls preload="metadata" src="ikot-ng-buhay.mp3"></audio>
-    </section>
-<section class="song">
+                                                                                                                                    
+<div class="tools"><input id="searchBox" type="search" placeholder="&#128269; Search a song title… 曲名をさがす" aria-label="Search songs"><button id="favChip" type="button">&#9829; Favourites お気に入り</button></div>
+<nav class="roomnav"><a href="#room-start">&#11088; START HERE</a><a href="#room-father">FOR FATHER</a><a href="#room-mother">FOR MOTHER</a><a href="#room-camiguin">CAMIGUIN & HOME</a><a href="#room-japan">THE JAPAN YEARS</a><a href="#room-guardian">THE GUARDIAN</a><a href="#room-noryel">FOR NORYEL</a><a href="#room-faith">FAITH & HEAVEN</a><a href="#room-love">LOVE & FAMILY</a><a href="#room-wide">THE WIDE SHELF</a></nav>
+<div class="room" id="room-start">
+<h3 class="roomhead">&#11088; START HERE <span class="roomjp">ここから聞いて</span> <span class="roomcount">10 songs that tell the whole story</span></h3>
+<div class="startlist">
+<button class="startbtn" type="button" data-goto="1"><span class="startnum">No. 1</span> SG AI BAND — First Sung Test Song</button>
+<button class="startbtn" type="button" data-goto="141"><span class="startnum">No. 141</span> Camiguin Island of Light</button>
+<button class="startbtn" type="button" data-goto="155"><span class="startnum">No. 155</span> Always Love You, Ma</button>
+<button class="startbtn" type="button" data-goto="168"><span class="startnum">No. 168</span> 2025</button>
+<button class="startbtn" type="button" data-goto="171"><span class="startnum">No. 171</span> これが私の人生</button>
+<button class="startbtn" type="button" data-goto="172"><span class="startnum">No. 172</span> This Is My Life</button>
+<button class="startbtn" type="button" data-goto="100"><span class="startnum">No. 100</span> Pirmi Kang Matibay</button>
+<button class="startbtn" type="button" data-goto="150"><span class="startnum">No. 150</span> Life in the Province</button>
+<button class="startbtn" type="button" data-goto="174"><span class="startnum">No. 174</span> NORYEL Is Born</button>
+<button class="startbtn" type="button" data-goto="176"><span class="startnum">No. 176</span> From the Ashes We Rise</button>
+</div></div>
+<div class="room" id="room-father">
+<h3 class="roomhead">FOR FATHER <span class="roomjp">父への歌</span> <span class="roomcount">3 songs</span></h3>
+<section class="song" id="song-168" data-num="168">
       <h2 style="color:#90caf9">2025</h2>
       <audio controls preload="metadata" src="2025.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
-      <h2 style="color:#f48fb1">Honor Thy Mother</h2>
-      <audio controls preload="metadata" src="honor-thy-mother.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#a7ffeb">Tomorrow, Where Are You</h2>
-      <audio controls preload="metadata" src="tomorrow-where-are-you.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffab91">Stand Forward (Second Version)</h2>
-      <audio controls preload="metadata" src="stand-forward-second-version.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#69f0ae">Into the Unknown</h2>
-      <audio controls preload="metadata" src="into-the-unknown.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ce93d8">Sa Habang Panahon</h2>
-      <audio controls preload="metadata" src="sa-habang-panahon.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffccbc">Feather in the Wind</h2>
-      <audio controls preload="metadata" src="feather-in-the-wind.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#9ccc65">Through the Shadows</h2>
-      <audio controls preload="metadata" src="through-the-shadows.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ef5350">Stand Forward</h2>
-      <audio controls preload="metadata" src="stand-forward.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#5c6bc0">Through Shadows and Storms</h2>
-      <audio controls preload="metadata" src="through-shadows-and-storms.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffee58">Conscience, Our Guiding Light</h2>
-      <audio controls preload="metadata" src="conscience-our-guiding-light.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#26a69a">The Power of Words</h2>
-      <audio controls preload="metadata" src="the-power-of-words.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#7e57c2">The Weight of Words</h2>
-      <audio controls preload="metadata" src="the-weight-of-words.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff9800">Always Love You, Ma</h2>
-      <audio controls preload="metadata" src="always-love-you-ma.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#cddc39">Like, Love, Marry, Family</h2>
-      <audio controls preload="metadata" src="like-love-marry-family.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#00bcd4">Four Cycles of Life</h2>
-      <audio controls preload="metadata" src="four-cycles-of-life.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#e91e63">Dance in the Rain</h2>
-      <audio controls preload="metadata" src="dance-in-the-rain.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#80cbc4">Apple of My Eye</h2>
-      <audio controls preload="metadata" src="apple-of-my-eye.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#b39ddb">Life in the Province</h2>
-      <audio controls preload="metadata" src="life-in-the-province.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff9e80">Shadows Beneath the Tree</h2>
-      <audio controls preload="metadata" src="shadows-beneath-the-tree.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffe57f">Timeless Flame</h2>
-      <audio controls preload="metadata" src="timeless-flame.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#b9f6ca">Bleeding Strength</h2>
-      <audio controls preload="metadata" src="bleeding-strength.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ea80fc">Steadfast Heart</h2>
-      <audio controls preload="metadata" src="steadfast-heart.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#82b1ff">Echoes of Growing Up</h2>
-      <audio controls preload="metadata" src="echoes-of-growing-up.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff8a80">Resurrect My Soul</h2>
-      <audio controls preload="metadata" src="resurrect-my-soul.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#aed581">Heroes in the Dance</h2>
-      <audio controls preload="metadata" src="heroes-in-the-dance.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#4dd0e1">Half My Life in Two Lands</h2>
-      <audio controls preload="metadata" src="half-my-life-in-two-lands.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#9575cd">Camiguin Island of Light</h2>
-      <audio controls preload="metadata" src="camiguin-island-of-light.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#f06292">二つの故郷</h2>
-      <audio controls preload="metadata" src="futatsu-no-furusato.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffb74d">Stronger at 54</h2>
-      <audio controls preload="metadata" src="stronger-at-54.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#4fc3f7">Waterfalls of Thought</h2>
-      <audio controls preload="metadata" src="waterfalls-of-thought.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#e57373">Friday Freedom</h2>
-      <audio controls preload="metadata" src="friday-freedom.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#81c784">Footprints in the Concrete</h2>
-      <audio controls preload="metadata" src="footprints-in-the-concrete.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#64b5f6">Digital Flares</h2>
-      <audio controls preload="metadata" src="digital-flares.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#a1887f">Beacon in the Storm</h2>
-      <audio controls preload="metadata" src="beacon-in-the-storm.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#90a4ae">The Sentinel</h2>
-      <audio controls preload="metadata" src="the-sentinel.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffd54f">SG Core OS Anthem</h2>
-      <audio controls preload="metadata" src="sg-core-os-anthem.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ba68c8">Guardian's Shield</h2>
-      <audio controls preload="metadata" src="guardians-shield.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#4db6ac">ニック・サンティアゴ</h2>
-      <audio controls preload="metadata" src="nick-santiago.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff8a65">One Guardian Together</h2>
-      <audio controls preload="metadata" src="one-guardian-together.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#78909c">The Guardian Rises</h2>
-      <audio controls preload="metadata" src="the-guardian-rises.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#8d6e63">The Core Awakens</h2>
-      <audio controls preload="metadata" src="the-core-awakens.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#66bb6a">The Guardian</h2>
-      <audio controls preload="metadata" src="the-guardian.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ec407a">Pulse of Light</h2>
-      <audio controls preload="metadata" src="pulse-of-light.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffca28">Hybrid Soul</h2>
-      <audio controls preload="metadata" src="hybrid-soul.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#42a5f5">Ahead of the Storm</h2>
-      <audio controls preload="metadata" src="ahead-of-the-storm.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ab47bc">Rise and Learn</h2>
-      <audio controls preload="metadata" src="rise-and-learn.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#d4e157">The DEDICATION TO HUMANITY</h2>
-      <audio controls preload="metadata" src="the-dedication-to-humanity.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#26c6da">Trabajo Duro</h2>
-      <audio controls preload="metadata" src="trabajo-duro.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff7043">THE OPEN SOURCE FAMILY</h2>
-      <audio controls preload="metadata" src="the-open-source-family.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffd700">Architects of the Future</h2>
-      <audio controls preload="metadata" src="architects-of-the-future.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffca28">CAPTAIN's DECLARATION</h2>
-      <audio controls preload="metadata" src="captains-declaration.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#03a9f4">Under Tokyo Skies</h2>
-      <audio controls preload="metadata" src="under-tokyo-skies.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff5722">PHILIPPINE FESTIVAL</h2>
-      <audio controls preload="metadata" src="philippine-festival-english.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#d81b60">Hearts Under Tokyo Skies</h2>
-      <audio controls preload="metadata" src="hearts-under-tokyo-skies.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffb74d">フィリピンフェスティバル</h2>
-      <audio controls preload="metadata" src="philippine-festival.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#a5d6a7">Thank You, Tokyo</h2>
-      <audio controls preload="metadata" src="thank-you-tokyo.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#b388ff">Starlight Fever</h2>
-      <audio controls preload="metadata" src="starlight-fever.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffab40">Savor the Fiesta</h2>
-      <audio controls preload="metadata" src="savor-the-fiesta.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#90a4ae">Living Heroes</h2>
-      <audio controls preload="metadata" src="living-heroes.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#fff9c4">はじめてのひかり（1さいのうた）</h2>
-      <audio controls preload="metadata" src="hajimete-no-hikari.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#f8bbd0">My Sweet Melody</h2>
-      <audio controls preload="metadata" src="my-sweet-melody.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffecb3">Little Star in December</h2>
-      <audio controls preload="metadata" src="little-star-in-december.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#dcedc8">Wishes for Noryel</h2>
-      <audio controls preload="metadata" src="wishes-for-noryel.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffff8d">Noryel's Light</h2>
-      <audio controls preload="metadata" src="noryels-light.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#cfd8dc">Winter Call</h2>
-      <audio controls preload="metadata" src="winter-call.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#039be5">Liwanag Hali sa Bituon kan Amihan</h2>
-      <audio controls preload="metadata" src="liwanag-hali-sa-bituon-kan-amihan.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#9e9d24">Noryel (Liwanag Version)</h2>
-      <audio controls preload="metadata" src="noryel-liwanag-version.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#00e676">Pirmi Kang Matibay</h2>
-      <audio controls preload="metadata" src="pirmi-kang-matibay.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#5e35b1">One Voice, One Path</h2>
-      <audio controls preload="metadata" src="one-voice-one-path.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#3949ab">Stars in the North</h2>
-      <audio controls preload="metadata" src="stars-in-the-north.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffd600">Liwanag Na Binago</h2>
-      <audio controls preload="metadata" src="liwanag-na-binago.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff5252">Christmas Cheers, Team PH</h2>
-      <audio controls preload="metadata" src="christmas-cheers-team-ph.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#c0ca33">Genetic Tango</h2>
-      <audio controls preload="metadata" src="genetic-tango.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffb300">Half a Century Strong</h2>
-      <audio controls preload="metadata" src="half-a-century-strong.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#8e24aa">Dear My Body</h2>
-      <audio controls preload="metadata" src="dear-my-body.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#80d8ff">Snow On A Saturday</h2>
-      <audio controls preload="metadata" src="snow-on-a-saturday.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffcc80">One Stop to Nakano</h2>
-      <audio controls preload="metadata" src="one-stop-to-nakano.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ef9a9a">Bawal Magkasakit</h2>
-      <audio controls preload="metadata" src="bawal-magkasakit.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#b3e5fc">Snow Day Happiness</h2>
-      <audio controls preload="metadata" src="snow-day-happiness.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#eceff1">White Bed Judgment Day</h2>
-      <audio controls preload="metadata" src="white-bed-judgment-day.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#a1887f">Mellow Down</h2>
-      <audio controls preload="metadata" src="mellow-down.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff8a65">半路迟到</h2>
-      <audio controls preload="metadata" src="banlu-chidao.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#64b5f6">Wanderlust Heartbreak</h2>
-      <audio controls preload="metadata" src="wanderlust-heartbreak.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ef5350">Break This Cycle</h2>
-      <audio controls preload="metadata" src="break-this-cycle.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffd54f">Starlight Anchor</h2>
-      <audio controls preload="metadata" src="starlight-anchor.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#81c784">Sabado Araw ng Pahinga</h2>
-      <audio controls preload="metadata" src="sabado-araw-ng-pahinga.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ccff00">Neon Over Roppongi</h2>
-      <audio controls preload="metadata" src="neon-over-roppongi.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#00e5ff">六本木のネオン</h2>
-      <audio controls preload="metadata" src="roppongi-no-neon.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffa726">Stand Till The End</h2>
-      <audio controls preload="metadata" src="stand-till-the-end.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#29b6f6">Runway Of Dreams</h2>
-      <audio controls preload="metadata" src="runway-of-dreams.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#5c6bc0">Haneda Sky Carousel</h2>
-      <audio controls preload="metadata" src="haneda-sky-carousel.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff80ab">Sakura Sky</h2>
-      <audio controls preload="metadata" src="sakura-sky.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#f06292">When Sakura Falls</h2>
-      <audio controls preload="metadata" src="when-sakura-falls.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff4081">Sakura, You Lift Us</h2>
-      <audio controls preload="metadata" src="sakura-you-lift-us.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#40c4ff">Tokyo Station Afternoon</h2>
-      <audio controls preload="metadata" src="tokyo-station-afternoon.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffea00">Ginto Aking Pag-asa</h2>
-      <audio controls preload="metadata" src="ginto-aking-pag-asa.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#18ffff">Karunungan</h2>
-      <audio controls preload="metadata" src="karunungan.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff6e40">Wild Ride</h2>
-      <audio controls preload="metadata" src="wild-ride.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#e040fb">Sea of Tulips</h2>
-      <audio controls preload="metadata" src="sea-of-tulips.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#aeea00">Aron Lang Mabuhi</h2>
-      <audio controls preload="metadata" src="aron-lang-mabuhi.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff8a80">Idad Singkwenta</h2>
-      <audio controls preload="metadata" src="idad-singkwenta.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#b2ff59">Asa Ka Karon</h2>
-      <audio controls preload="metadata" src="asa-ka-karon.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#e91e63">Rose Garden</h2>
-      <audio controls preload="metadata" src="rose-garden.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#26a69a">March Forward</h2>
-      <audio controls preload="metadata" src="march-forward.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffee58">Noryel</h2>
-      <audio controls preload="metadata" src="noryel.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#f06292">Destiny</h2>
-      <audio controls preload="metadata" src="destiny.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#9ccc65">Greener Pasture</h2>
-      <audio controls preload="metadata" src="greener-pasture.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#7e57c2">Expectation vs Reality</h2>
-      <audio controls preload="metadata" src="expectation-vs-reality.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ec407a">Love Versus Hate</h2>
-      <audio controls preload="metadata" src="love-versus-hate.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffd740">Sunshine Soul</h2>
-      <audio controls preload="metadata" src="sunshine-soul.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#f4511e">Never Surrender Run</h2>
-      <audio controls preload="metadata" src="never-surrender-run.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ab47bc">One And Only Son</h2>
-      <audio controls preload="metadata" src="one-and-only-son.mp3"></audio>
-    </section>
-    <section class="song">
+<section class="song" id="song-55" data-num="55">
       <h2 style="color:#f0f4c3">Plainly About My Father</h2>
       <audio controls preload="metadata" src="plainly-about-my-father.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-    <section class="song">
-      <h2 style="color:#e0e0e0">Mirror Law</h2>
-      <audio controls preload="metadata" src="mirror-law.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#8d6e63">Sunday Morning Breakdown</h2>
-      <audio controls preload="metadata" src="sunday-morning-breakdown.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#d4e157">Latin Casting</h2>
-      <audio controls preload="metadata" src="latin-casting.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#e57373">Philippines</h2>
-      <audio controls preload="metadata" src="philippines.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#4db6ac">Okutama Adventure</h2>
-      <audio controls preload="metadata" src="okutama-adventure.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffca28">True Treasure</h2>
-      <audio controls preload="metadata" src="true-treasure.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#81c784">Nature's Treasure</h2>
-      <audio controls preload="metadata" src="natures-treasure.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#fff176">Our Father Above</h2>
-      <audio controls preload="metadata" src="our-father-above.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#c5cae9">Minimalist Lifestyle</h2>
-      <audio controls preload="metadata" src="minimalist-lifestyle.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#4fc3f7">Short Sweet River</h2>
-      <audio controls preload="metadata" src="short-sweet-river.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ba68c8">I Love You Lord</h2>
-      <audio controls preload="metadata" src="i-love-you-lord.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffe0b2">Salt in Your Wake</h2>
-      <audio controls preload="metadata" src="salt-in-your-wake.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#f48fb1">Sweetness Stayed</h2>
-      <audio controls preload="metadata" src="sweetness-stayed.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#c6ff00">The Next Adventure</h2>
-      <audio controls preload="metadata" src="the-next-adventure.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#f4ff81">Sense of Wonder</h2>
-      <audio controls preload="metadata" src="sense-of-wonder.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#90caf9">Saturday Favorite Day</h2>
-      <audio controls preload="metadata" src="saturday-favorite-day.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#bcaaa4">Around Us</h2>
-      <audio controls preload="metadata" src="around-us.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#dce775">Prayer of Protection</h2>
-      <audio controls preload="metadata" src="prayer-of-protection.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#7986cb">Sunday to Kamakura</h2>
-      <audio controls preload="metadata" src="sunday-to-kamakura.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#80cbc4">Enoshima Train Ride</h2>
-      <audio controls preload="metadata" src="enoshima-train-ride.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ff7043">Yokohama Glow</h2>
-      <audio controls preload="metadata" src="yokohama-glow.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#b2dfdb">Pierce The Storm</h2>
-      <audio controls preload="metadata" src="pierce-the-storm.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#ffccbc">Keep Walking Forward</h2>
-      <audio controls preload="metadata" src="keep-walking-forward.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ffe082">After the Storm</h2>
-      <audio controls preload="metadata" src="after-the-storm.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#e1bee7">Mahal Kita Noon Pa Man</h2>
-      <audio controls preload="metadata" src="mahal-kita-noon-pa-man.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ff9e80">Hands Held High</h2>
-      <audio controls preload="metadata" src="hands-held-high.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#a7ffeb">Everlasting Life</h2>
-      <audio controls preload="metadata" src="everlasting-life.mp3"></audio>
-    </section>
-    <section class="song">
-      <h2 style="color:#d7ccc8">Dust to Dust</h2>
-      <audio controls preload="metadata" src="dust-to-dust.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#f8bbd0">Whole World</h2>
-      <audio controls preload="metadata" src="whole-world.mp3"></audio>
-    </section>
-<section class="song">
+<section class="song" id="song-25" data-num="25">
       <h2 style="color:#fff59d">Plainly About Father</h2>
       <audio controls preload="metadata" src="plainly-about-father.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
-      <h2 style="color:#c5e1a5">Dominion Dance</h2>
-      <audio controls preload="metadata" src="dominion-dance.mp3"></audio>
+</div>
+<div class="room" id="room-mother">
+<h3 class="roomhead">FOR MOTHER <span class="roomjp">母への歌</span> <span class="roomcount">2 songs</span></h3>
+<section class="song" id="song-167" data-num="167">
+      <h2 style="color:#f48fb1">Honor Thy Mother</h2>
+      <audio controls preload="metadata" src="honor-thy-mother.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-155" data-num="155">
+      <h2 style="color:#ff9800">Always Love You, Ma</h2>
+      <audio controls preload="metadata" src="always-love-you-ma.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-camiguin">
+<h3 class="roomhead">CAMIGUIN & HOME <span class="roomjp">カミギンと故郷</span> <span class="roomcount">5 songs</span></h3>
+<section class="song" id="song-150" data-num="150">
+      <h2 style="color:#b39ddb">Life in the Province</h2>
+      <audio controls preload="metadata" src="life-in-the-province.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-142" data-num="142">
+      <h2 style="color:#4dd0e1">Half My Life in Two Lands</h2>
+      <audio controls preload="metadata" src="half-my-life-in-two-lands.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-141" data-num="141">
+      <h2 style="color:#9575cd">Camiguin Island of Light</h2>
+      <audio controls preload="metadata" src="camiguin-island-of-light.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-140" data-num="140">
+      <h2 style="color:#f06292">二つの故郷</h2>
+      <audio controls preload="metadata" src="futatsu-no-furusato.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-51" data-num="51">
+      <h2 style="color:#e57373">Philippines</h2>
+      <audio controls preload="metadata" src="philippines.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-japan">
+<h3 class="roomhead">THE JAPAN YEARS <span class="roomjp">日本の年月</span> <span class="roomcount">15 songs</span></h3>
+<section class="song" id="song-116" data-num="116">
+      <h2 style="color:#03a9f4">Under Tokyo Skies</h2>
+      <audio controls preload="metadata" src="under-tokyo-skies.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-114" data-num="114">
+      <h2 style="color:#d81b60">Hearts Under Tokyo Skies</h2>
+      <audio controls preload="metadata" src="hearts-under-tokyo-skies.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-112" data-num="112">
+      <h2 style="color:#a5d6a7">Thank You, Tokyo</h2>
+      <audio controls preload="metadata" src="thank-you-tokyo.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-91" data-num="91">
+      <h2 style="color:#ffcc80">One Stop to Nakano</h2>
+      <audio controls preload="metadata" src="one-stop-to-nakano.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-81" data-num="81">
+      <h2 style="color:#ccff00">Neon Over Roppongi</h2>
+      <audio controls preload="metadata" src="neon-over-roppongi.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-80" data-num="80">
+      <h2 style="color:#00e5ff">六本木のネオン</h2>
+      <audio controls preload="metadata" src="roppongi-no-neon.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-77" data-num="77">
+      <h2 style="color:#5c6bc0">Haneda Sky Carousel</h2>
+      <audio controls preload="metadata" src="haneda-sky-carousel.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-76" data-num="76">
+      <h2 style="color:#ff80ab">Sakura Sky</h2>
+      <audio controls preload="metadata" src="sakura-sky.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-75" data-num="75">
+      <h2 style="color:#f06292">When Sakura Falls</h2>
+      <audio controls preload="metadata" src="when-sakura-falls.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-74" data-num="74">
+      <h2 style="color:#ff4081">Sakura, You Lift Us</h2>
+      <audio controls preload="metadata" src="sakura-you-lift-us.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-73" data-num="73">
+      <h2 style="color:#40c4ff">Tokyo Station Afternoon</h2>
+      <audio controls preload="metadata" src="tokyo-station-afternoon.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-50" data-num="50">
+      <h2 style="color:#4db6ac">Okutama Adventure</h2>
+      <audio controls preload="metadata" src="okutama-adventure.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-36" data-num="36">
+      <h2 style="color:#7986cb">Sunday to Kamakura</h2>
+      <audio controls preload="metadata" src="sunday-to-kamakura.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-35" data-num="35">
+      <h2 style="color:#80cbc4">Enoshima Train Ride</h2>
+      <audio controls preload="metadata" src="enoshima-train-ride.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-34" data-num="34">
+      <h2 style="color:#ff7043">Yokohama Glow</h2>
+      <audio controls preload="metadata" src="yokohama-glow.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-guardian">
+<h3 class="roomhead">THE GUARDIAN <span class="roomjp">ガーディアン</span> <span class="roomcount">11 songs</span></h3>
+<section class="song" id="song-175" data-num="175">
+      <h2 style="color:#00e676">Guardian of Tomorrow</h2>
+      <audio controls preload="metadata" src="guardian-of-tomorrow.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-133" data-num="133">
+      <h2 style="color:#90a4ae">The Sentinel</h2>
+      <audio controls preload="metadata" src="the-sentinel.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-132" data-num="132">
+      <h2 style="color:#ffd54f">SG Core OS Anthem</h2>
+      <audio controls preload="metadata" src="sg-core-os-anthem.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-131" data-num="131">
+      <h2 style="color:#ba68c8">Guardian's Shield</h2>
+      <audio controls preload="metadata" src="guardians-shield.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-129" data-num="129">
+      <h2 style="color:#ff8a65">One Guardian Together</h2>
+      <audio controls preload="metadata" src="one-guardian-together.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-128" data-num="128">
+      <h2 style="color:#78909c">The Guardian Rises</h2>
+      <audio controls preload="metadata" src="the-guardian-rises.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-127" data-num="127">
+      <h2 style="color:#8d6e63">The Core Awakens</h2>
+      <audio controls preload="metadata" src="the-core-awakens.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-126" data-num="126">
+      <h2 style="color:#66bb6a">The Guardian</h2>
+      <audio controls preload="metadata" src="the-guardian.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-125" data-num="125">
+      <h2 style="color:#ec407a">Pulse of Light</h2>
+      <audio controls preload="metadata" src="pulse-of-light.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-123" data-num="123">
+      <h2 style="color:#42a5f5">Ahead of the Storm</h2>
+      <audio controls preload="metadata" src="ahead-of-the-storm.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-119" data-num="119">
+      <h2 style="color:#ff7043">THE OPEN SOURCE FAMILY</h2>
+      <audio controls preload="metadata" src="the-open-source-family.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-noryel">
+<h3 class="roomhead">FOR NORYEL <span class="roomjp">ノリエルへ</span> <span class="roomcount">6 songs</span></h3>
+<section class="song" id="song-174" data-num="174">
+      <h2 style="color:#fdd835">NORYEL Is Born</h2>
+      <audio controls preload="metadata" src="noryel-is-born.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-173" data-num="173">
+      <h2 style="color:#d81b60">Maryjane and Noryel</h2>
+      <audio controls preload="metadata" src="maryjane-and-noryel.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-105" data-num="105">
+      <h2 style="color:#dcedc8">Wishes for Noryel</h2>
+      <audio controls preload="metadata" src="wishes-for-noryel.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-104" data-num="104">
+      <h2 style="color:#ffff8d">Noryel's Light</h2>
+      <audio controls preload="metadata" src="noryels-light.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-101" data-num="101">
+      <h2 style="color:#9e9d24">Noryel (Liwanag Version)</h2>
+      <audio controls preload="metadata" src="noryel-liwanag-version.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-63" data-num="63">
+      <h2 style="color:#ffee58">Noryel</h2>
+      <audio controls preload="metadata" src="noryel.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-faith">
+<h3 class="roomhead">FAITH & HEAVEN <span class="roomjp">信仰と天国</span> <span class="roomcount">19 songs</span></h3>
+<section class="song" id="song-144" data-num="144">
+      <h2 style="color:#ff8a80">Resurrect My Soul</h2>
+      <audio controls preload="metadata" src="resurrect-my-soul.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-88" data-num="88">
+      <h2 style="color:#eceff1">White Bed Judgment Day</h2>
+      <audio controls preload="metadata" src="white-bed-judgment-day.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-47" data-num="47">
+      <h2 style="color:#fff176">Our Father Above</h2>
+      <audio controls preload="metadata" src="our-father-above.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-44" data-num="44">
+      <h2 style="color:#ba68c8">I Love You Lord</h2>
+      <audio controls preload="metadata" src="i-love-you-lord.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-37" data-num="37">
+      <h2 style="color:#dce775">Prayer of Protection</h2>
+      <audio controls preload="metadata" src="prayer-of-protection.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-29" data-num="29">
+      <h2 style="color:#ff9e80">Hands Held High</h2>
+      <audio controls preload="metadata" src="hands-held-high.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-28" data-num="28">
+      <h2 style="color:#a7ffeb">Everlasting Life</h2>
+      <audio controls preload="metadata" src="everlasting-life.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-27" data-num="27">
+      <h2 style="color:#d7ccc8">Dust to Dust</h2>
+      <audio controls preload="metadata" src="dust-to-dust.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-23" data-num="23">
       <h2 style="color:#b39ddb">Divine Swagger</h2>
       <audio controls preload="metadata" src="divine-swagger.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-22" data-num="22">
       <h2 style="color:#81d4fa">Unseen Eternal</h2>
       <audio controls preload="metadata" src="unseen-eternal.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-21" data-num="21">
       <h2 style="color:#ffab91">Never Pass Away</h2>
       <audio controls preload="metadata" src="never-pass-away.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
-      <h2 style="color:#9575cd">Laging Nasa Iyo</h2>
-      <audio controls preload="metadata" src="laging-nasa-iyo.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#b0bec5">Nature's Fury</h2>
-      <audio controls preload="metadata" src="natures-fury.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#e6ee9c">Ikaw ang Dahilan</h2>
-      <audio controls preload="metadata" src="ikaw-ang-dahilan.mp3"></audio>
-    </section>
-<section class="song">
+<section class="song" id="song-17" data-num="17">
       <h2 style="color:#ffd54f">In His Hands</h2>
       <audio controls preload="metadata" src="in-his-hands.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-    <section class="song">
+<section class="song" id="song-16" data-num="16">
       <h2 style="color:#4dd0e1">From Womb to Eternity</h2>
       <audio controls preload="metadata" src="from-womb-to-eternity.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
-      <h2 style="color:#69f0ae">Treasure In My Chest</h2>
-      <audio controls preload="metadata" src="treasure-in-my-chest.mp3"></audio>
-    </section>
-<section class="song">
-      <h2 style="color:#ce93d8">Treasure Chest</h2>
-      <audio controls preload="metadata" src="treasure-chest.mp3"></audio>
-    </section>
-<section class="song">
+<section class="song" id="song-13" data-num="13">
       <h2 style="color:#ea80fc">Faithful Always</h2>
       <audio controls preload="metadata" src="faithful-always.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-12" data-num="12">
       <h2 style="color:#ff1744">Temples of Fire</h2>
       <audio controls preload="metadata" src="temples-of-fire.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-11" data-num="11">
       <h2 style="color:#ffffff">Our Father</h2>
       <audio controls preload="metadata" src="our-father.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-10" data-num="10">
       <h2 style="color:#ffe600">Prayer</h2>
       <audio controls preload="metadata" src="prayer.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-<section class="song">
+<section class="song" id="song-9" data-num="9">
       <h2 style="color:#f2b134">The Seventh Day</h2>
       <audio controls preload="metadata" src="the-seventh-day.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-
-    <section class="song">
-      <h2 style="color:#2fd4c4">Live for the Sake of Others</h2>
-      <audio controls preload="metadata" src="live-for-the-sake-of-others.mp3"></audio>
-    </section>
-
-    <section class="song">
-      <h2 style="color:#ff7eb0">Legacy of Love</h2>
-      <audio controls preload="metadata" src="legacy-of-love.mp3"></audio>
-    </section>
-
-    <section class="song">
-      <h2 style="color:#4db2ff">My Super Hero</h2>
-      <audio controls preload="metadata" src="my-super-hero.mp3"></audio>
-    </section>
-
-    <section class="song">
-      <h2 style="color:#a678ff">Morning Came Soft</h2>
-      <audio controls preload="metadata" src="morning-came-soft.mp3"></audio>
-    </section>
-
-    <section class="song">
-      <h2 style="color:#58c172">Barefoot Sundays</h2>
-      <audio controls preload="metadata" src="barefoot-sundays.mp3"></audio>
-    </section>
-
-    <section class="song">
+<section class="song" id="song-3" data-num="3">
       <h2 style="color:#ef6f6c">Gods Hands</h2>
       <audio controls preload="metadata" src="gods-hands.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-
-    <section class="song">
+</div>
+<div class="room" id="room-love">
+<h3 class="roomhead">LOVE & FAMILY <span class="roomjp">愛と家族</span> <span class="roomcount">8 songs</span></h3>
+<section class="song" id="song-164" data-num="164">
+      <h2 style="color:#69f0ae">Into the Unknown</h2>
+      <audio controls preload="metadata" src="into-the-unknown.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-163" data-num="163">
+      <h2 style="color:#ce93d8">Sa Habang Panahon</h2>
+      <audio controls preload="metadata" src="sa-habang-panahon.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-154" data-num="154">
+      <h2 style="color:#cddc39">Like, Love, Marry, Family</h2>
+      <audio controls preload="metadata" src="like-love-marry-family.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-153" data-num="153">
+      <h2 style="color:#00bcd4">Four Cycles of Life</h2>
+      <audio controls preload="metadata" src="four-cycles-of-life.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-151" data-num="151">
+      <h2 style="color:#80cbc4">Apple of My Eye</h2>
+      <audio controls preload="metadata" src="apple-of-my-eye.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-59" data-num="59">
+      <h2 style="color:#ec407a">Love Versus Hate</h2>
+      <audio controls preload="metadata" src="love-versus-hate.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-30" data-num="30">
+      <h2 style="color:#e1bee7">Mahal Kita Noon Pa Man</h2>
+      <audio controls preload="metadata" src="mahal-kita-noon-pa-man.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-7" data-num="7">
+      <h2 style="color:#ff7eb0">Legacy of Love</h2>
+      <audio controls preload="metadata" src="legacy-of-love.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+</div>
+<div class="room" id="room-wide">
+<h3 class="roomhead">THE WIDE SHELF <span class="roomjp">広い棚 · すべての歌</span> <span class="roomcount">107 songs</span></h3>
+<section class="song" id="song-176" data-num="176">
+      <h2 style="color:#ff5722">From the Ashes We Rise</h2>
+      <audio controls preload="metadata" src="from-the-ashes-we-rise.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-172" data-num="172">
+      <h2 style="color:#29b6f6">This Is My Life</h2>
+      <audio controls preload="metadata" src="this-is-my-life.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-171" data-num="171">
+      <h2 style="color:#ffa726">これが私の人生</h2>
+      <audio controls preload="metadata" src="kore-ga-watashi-no-jinsei.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-170" data-num="170">
+      <h2 style="color:#bcaaa4">Stand Forward (Third Version)</h2>
+      <audio controls preload="metadata" src="stand-forward-third-version.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-169" data-num="169">
+      <h2 style="color:#fff176">Ikot ng Buhay</h2>
+      <audio controls preload="metadata" src="ikot-ng-buhay.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-166" data-num="166">
+      <h2 style="color:#a7ffeb">Tomorrow, Where Are You</h2>
+      <audio controls preload="metadata" src="tomorrow-where-are-you.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-165" data-num="165">
+      <h2 style="color:#ffab91">Stand Forward (Second Version)</h2>
+      <audio controls preload="metadata" src="stand-forward-second-version.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-162" data-num="162">
+      <h2 style="color:#ffccbc">Feather in the Wind</h2>
+      <audio controls preload="metadata" src="feather-in-the-wind.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-161" data-num="161">
+      <h2 style="color:#9ccc65">Through the Shadows</h2>
+      <audio controls preload="metadata" src="through-the-shadows.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-160" data-num="160">
+      <h2 style="color:#ef5350">Stand Forward</h2>
+      <audio controls preload="metadata" src="stand-forward.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-159" data-num="159">
+      <h2 style="color:#5c6bc0">Through Shadows and Storms</h2>
+      <audio controls preload="metadata" src="through-shadows-and-storms.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-158" data-num="158">
+      <h2 style="color:#ffee58">Conscience, Our Guiding Light</h2>
+      <audio controls preload="metadata" src="conscience-our-guiding-light.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-157" data-num="157">
+      <h2 style="color:#26a69a">The Power of Words</h2>
+      <audio controls preload="metadata" src="the-power-of-words.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-156" data-num="156">
+      <h2 style="color:#7e57c2">The Weight of Words</h2>
+      <audio controls preload="metadata" src="the-weight-of-words.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-152" data-num="152">
+      <h2 style="color:#e91e63">Dance in the Rain</h2>
+      <audio controls preload="metadata" src="dance-in-the-rain.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-149" data-num="149">
+      <h2 style="color:#ff9e80">Shadows Beneath the Tree</h2>
+      <audio controls preload="metadata" src="shadows-beneath-the-tree.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-148" data-num="148">
+      <h2 style="color:#ffe57f">Timeless Flame</h2>
+      <audio controls preload="metadata" src="timeless-flame.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-147" data-num="147">
+      <h2 style="color:#b9f6ca">Bleeding Strength</h2>
+      <audio controls preload="metadata" src="bleeding-strength.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-146" data-num="146">
+      <h2 style="color:#ea80fc">Steadfast Heart</h2>
+      <audio controls preload="metadata" src="steadfast-heart.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-145" data-num="145">
+      <h2 style="color:#82b1ff">Echoes of Growing Up</h2>
+      <audio controls preload="metadata" src="echoes-of-growing-up.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-143" data-num="143">
+      <h2 style="color:#aed581">Heroes in the Dance</h2>
+      <audio controls preload="metadata" src="heroes-in-the-dance.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-139" data-num="139">
+      <h2 style="color:#ffb74d">Stronger at 54</h2>
+      <audio controls preload="metadata" src="stronger-at-54.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-138" data-num="138">
+      <h2 style="color:#4fc3f7">Waterfalls of Thought</h2>
+      <audio controls preload="metadata" src="waterfalls-of-thought.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-137" data-num="137">
+      <h2 style="color:#e57373">Friday Freedom</h2>
+      <audio controls preload="metadata" src="friday-freedom.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-136" data-num="136">
+      <h2 style="color:#81c784">Footprints in the Concrete</h2>
+      <audio controls preload="metadata" src="footprints-in-the-concrete.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-135" data-num="135">
+      <h2 style="color:#64b5f6">Digital Flares</h2>
+      <audio controls preload="metadata" src="digital-flares.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-134" data-num="134">
+      <h2 style="color:#a1887f">Beacon in the Storm</h2>
+      <audio controls preload="metadata" src="beacon-in-the-storm.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-130" data-num="130">
+      <h2 style="color:#4db6ac">ニック・サンティアゴ</h2>
+      <audio controls preload="metadata" src="nick-santiago.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-124" data-num="124">
+      <h2 style="color:#ffca28">Hybrid Soul</h2>
+      <audio controls preload="metadata" src="hybrid-soul.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-122" data-num="122">
+      <h2 style="color:#ab47bc">Rise and Learn</h2>
+      <audio controls preload="metadata" src="rise-and-learn.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-121" data-num="121">
+      <h2 style="color:#d4e157">The DEDICATION TO HUMANITY</h2>
+      <audio controls preload="metadata" src="the-dedication-to-humanity.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-120" data-num="120">
+      <h2 style="color:#26c6da">Trabajo Duro</h2>
+      <audio controls preload="metadata" src="trabajo-duro.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-118" data-num="118">
+      <h2 style="color:#ffd700">Architects of the Future</h2>
+      <audio controls preload="metadata" src="architects-of-the-future.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-117" data-num="117">
+      <h2 style="color:#ffca28">CAPTAIN's DECLARATION</h2>
+      <audio controls preload="metadata" src="captains-declaration.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-115" data-num="115">
+      <h2 style="color:#ff5722">PHILIPPINE FESTIVAL</h2>
+      <audio controls preload="metadata" src="philippine-festival-english.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-113" data-num="113">
+      <h2 style="color:#ffb74d">フィリピンフェスティバル</h2>
+      <audio controls preload="metadata" src="philippine-festival.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-111" data-num="111">
+      <h2 style="color:#b388ff">Starlight Fever</h2>
+      <audio controls preload="metadata" src="starlight-fever.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-110" data-num="110">
+      <h2 style="color:#ffab40">Savor the Fiesta</h2>
+      <audio controls preload="metadata" src="savor-the-fiesta.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-109" data-num="109">
+      <h2 style="color:#90a4ae">Living Heroes</h2>
+      <audio controls preload="metadata" src="living-heroes.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-108" data-num="108">
+      <h2 style="color:#fff9c4">はじめてのひかり（1さいのうた）</h2>
+      <audio controls preload="metadata" src="hajimete-no-hikari.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-107" data-num="107">
+      <h2 style="color:#f8bbd0">My Sweet Melody</h2>
+      <audio controls preload="metadata" src="my-sweet-melody.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-106" data-num="106">
+      <h2 style="color:#ffecb3">Little Star in December</h2>
+      <audio controls preload="metadata" src="little-star-in-december.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-103" data-num="103">
+      <h2 style="color:#cfd8dc">Winter Call</h2>
+      <audio controls preload="metadata" src="winter-call.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-102" data-num="102">
+      <h2 style="color:#039be5">Liwanag Hali sa Bituon kan Amihan</h2>
+      <audio controls preload="metadata" src="liwanag-hali-sa-bituon-kan-amihan.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-100" data-num="100">
+      <h2 style="color:#00e676">Pirmi Kang Matibay</h2>
+      <audio controls preload="metadata" src="pirmi-kang-matibay.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-99" data-num="99">
+      <h2 style="color:#5e35b1">One Voice, One Path</h2>
+      <audio controls preload="metadata" src="one-voice-one-path.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-98" data-num="98">
+      <h2 style="color:#3949ab">Stars in the North</h2>
+      <audio controls preload="metadata" src="stars-in-the-north.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-97" data-num="97">
+      <h2 style="color:#ffd600">Liwanag Na Binago</h2>
+      <audio controls preload="metadata" src="liwanag-na-binago.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-96" data-num="96">
+      <h2 style="color:#ff5252">Christmas Cheers, Team PH</h2>
+      <audio controls preload="metadata" src="christmas-cheers-team-ph.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-95" data-num="95">
+      <h2 style="color:#c0ca33">Genetic Tango</h2>
+      <audio controls preload="metadata" src="genetic-tango.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-94" data-num="94">
+      <h2 style="color:#ffb300">Half a Century Strong</h2>
+      <audio controls preload="metadata" src="half-a-century-strong.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-93" data-num="93">
+      <h2 style="color:#8e24aa">Dear My Body</h2>
+      <audio controls preload="metadata" src="dear-my-body.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-92" data-num="92">
+      <h2 style="color:#80d8ff">Snow On A Saturday</h2>
+      <audio controls preload="metadata" src="snow-on-a-saturday.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-90" data-num="90">
+      <h2 style="color:#ef9a9a">Bawal Magkasakit</h2>
+      <audio controls preload="metadata" src="bawal-magkasakit.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-89" data-num="89">
+      <h2 style="color:#b3e5fc">Snow Day Happiness</h2>
+      <audio controls preload="metadata" src="snow-day-happiness.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-87" data-num="87">
+      <h2 style="color:#a1887f">Mellow Down</h2>
+      <audio controls preload="metadata" src="mellow-down.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-86" data-num="86">
+      <h2 style="color:#ff8a65">半路迟到</h2>
+      <audio controls preload="metadata" src="banlu-chidao.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-85" data-num="85">
+      <h2 style="color:#64b5f6">Wanderlust Heartbreak</h2>
+      <audio controls preload="metadata" src="wanderlust-heartbreak.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-84" data-num="84">
+      <h2 style="color:#ef5350">Break This Cycle</h2>
+      <audio controls preload="metadata" src="break-this-cycle.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-83" data-num="83">
+      <h2 style="color:#ffd54f">Starlight Anchor</h2>
+      <audio controls preload="metadata" src="starlight-anchor.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-82" data-num="82">
+      <h2 style="color:#81c784">Sabado Araw ng Pahinga</h2>
+      <audio controls preload="metadata" src="sabado-araw-ng-pahinga.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-79" data-num="79">
+      <h2 style="color:#ffa726">Stand Till The End</h2>
+      <audio controls preload="metadata" src="stand-till-the-end.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-78" data-num="78">
+      <h2 style="color:#29b6f6">Runway Of Dreams</h2>
+      <audio controls preload="metadata" src="runway-of-dreams.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-72" data-num="72">
+      <h2 style="color:#ffea00">Ginto Aking Pag-asa</h2>
+      <audio controls preload="metadata" src="ginto-aking-pag-asa.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-71" data-num="71">
+      <h2 style="color:#18ffff">Karunungan</h2>
+      <audio controls preload="metadata" src="karunungan.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-70" data-num="70">
+      <h2 style="color:#ff6e40">Wild Ride</h2>
+      <audio controls preload="metadata" src="wild-ride.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-69" data-num="69">
+      <h2 style="color:#e040fb">Sea of Tulips</h2>
+      <audio controls preload="metadata" src="sea-of-tulips.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-68" data-num="68">
+      <h2 style="color:#aeea00">Aron Lang Mabuhi</h2>
+      <audio controls preload="metadata" src="aron-lang-mabuhi.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-67" data-num="67">
+      <h2 style="color:#ff8a80">Idad Singkwenta</h2>
+      <audio controls preload="metadata" src="idad-singkwenta.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-66" data-num="66">
+      <h2 style="color:#b2ff59">Asa Ka Karon</h2>
+      <audio controls preload="metadata" src="asa-ka-karon.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-65" data-num="65">
+      <h2 style="color:#e91e63">Rose Garden</h2>
+      <audio controls preload="metadata" src="rose-garden.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-64" data-num="64">
+      <h2 style="color:#26a69a">March Forward</h2>
+      <audio controls preload="metadata" src="march-forward.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-62" data-num="62">
+      <h2 style="color:#f06292">Destiny</h2>
+      <audio controls preload="metadata" src="destiny.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-61" data-num="61">
+      <h2 style="color:#9ccc65">Greener Pasture</h2>
+      <audio controls preload="metadata" src="greener-pasture.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-60" data-num="60">
+      <h2 style="color:#7e57c2">Expectation vs Reality</h2>
+      <audio controls preload="metadata" src="expectation-vs-reality.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-58" data-num="58">
+      <h2 style="color:#ffd740">Sunshine Soul</h2>
+      <audio controls preload="metadata" src="sunshine-soul.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-57" data-num="57">
+      <h2 style="color:#f4511e">Never Surrender Run</h2>
+      <audio controls preload="metadata" src="never-surrender-run.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-56" data-num="56">
+      <h2 style="color:#ab47bc">One And Only Son</h2>
+      <audio controls preload="metadata" src="one-and-only-son.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-54" data-num="54">
+      <h2 style="color:#e0e0e0">Mirror Law</h2>
+      <audio controls preload="metadata" src="mirror-law.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-53" data-num="53">
+      <h2 style="color:#8d6e63">Sunday Morning Breakdown</h2>
+      <audio controls preload="metadata" src="sunday-morning-breakdown.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-52" data-num="52">
+      <h2 style="color:#d4e157">Latin Casting</h2>
+      <audio controls preload="metadata" src="latin-casting.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-49" data-num="49">
+      <h2 style="color:#ffca28">True Treasure</h2>
+      <audio controls preload="metadata" src="true-treasure.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-48" data-num="48">
+      <h2 style="color:#81c784">Nature's Treasure</h2>
+      <audio controls preload="metadata" src="natures-treasure.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-46" data-num="46">
+      <h2 style="color:#c5cae9">Minimalist Lifestyle</h2>
+      <audio controls preload="metadata" src="minimalist-lifestyle.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-45" data-num="45">
+      <h2 style="color:#4fc3f7">Short Sweet River</h2>
+      <audio controls preload="metadata" src="short-sweet-river.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-43" data-num="43">
+      <h2 style="color:#ffe0b2">Salt in Your Wake</h2>
+      <audio controls preload="metadata" src="salt-in-your-wake.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-42" data-num="42">
+      <h2 style="color:#f48fb1">Sweetness Stayed</h2>
+      <audio controls preload="metadata" src="sweetness-stayed.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-41" data-num="41">
+      <h2 style="color:#c6ff00">The Next Adventure</h2>
+      <audio controls preload="metadata" src="the-next-adventure.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-40" data-num="40">
+      <h2 style="color:#f4ff81">Sense of Wonder</h2>
+      <audio controls preload="metadata" src="sense-of-wonder.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-39" data-num="39">
+      <h2 style="color:#90caf9">Saturday Favorite Day</h2>
+      <audio controls preload="metadata" src="saturday-favorite-day.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-38" data-num="38">
+      <h2 style="color:#bcaaa4">Around Us</h2>
+      <audio controls preload="metadata" src="around-us.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-33" data-num="33">
+      <h2 style="color:#b2dfdb">Pierce The Storm</h2>
+      <audio controls preload="metadata" src="pierce-the-storm.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-32" data-num="32">
+      <h2 style="color:#ffccbc">Keep Walking Forward</h2>
+      <audio controls preload="metadata" src="keep-walking-forward.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-31" data-num="31">
+      <h2 style="color:#ffe082">After the Storm</h2>
+      <audio controls preload="metadata" src="after-the-storm.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-26" data-num="26">
+      <h2 style="color:#f8bbd0">Whole World</h2>
+      <audio controls preload="metadata" src="whole-world.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-24" data-num="24">
+      <h2 style="color:#c5e1a5">Dominion Dance</h2>
+      <audio controls preload="metadata" src="dominion-dance.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-20" data-num="20">
+      <h2 style="color:#9575cd">Laging Nasa Iyo</h2>
+      <audio controls preload="metadata" src="laging-nasa-iyo.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-19" data-num="19">
+      <h2 style="color:#b0bec5">Nature's Fury</h2>
+      <audio controls preload="metadata" src="natures-fury.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-18" data-num="18">
+      <h2 style="color:#e6ee9c">Ikaw ang Dahilan</h2>
+      <audio controls preload="metadata" src="ikaw-ang-dahilan.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-15" data-num="15">
+      <h2 style="color:#69f0ae">Treasure In My Chest</h2>
+      <audio controls preload="metadata" src="treasure-in-my-chest.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-14" data-num="14">
+      <h2 style="color:#ce93d8">Treasure Chest</h2>
+      <audio controls preload="metadata" src="treasure-chest.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-8" data-num="8">
+      <h2 style="color:#2fd4c4">Live for the Sake of Others</h2>
+      <audio controls preload="metadata" src="live-for-the-sake-of-others.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-6" data-num="6">
+      <h2 style="color:#4db2ff">My Super Hero</h2>
+      <audio controls preload="metadata" src="my-super-hero.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-5" data-num="5">
+      <h2 style="color:#a678ff">Morning Came Soft</h2>
+      <audio controls preload="metadata" src="morning-came-soft.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-4" data-num="4">
+      <h2 style="color:#58c172">Barefoot Sundays</h2>
+      <audio controls preload="metadata" src="barefoot-sundays.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
+    </section>
+<section class="song" id="song-2" data-num="2">
       <h2 style="color:#ff9440">Through the Difficult Times — the founder's own song (2m29s)</h2>
       <audio controls preload="metadata" src="through-the-difficult-times.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-
-    <section class="song">
+<section class="song" id="song-1" data-num="1">
       <h2 style="color:#7dd87d">SG AI BAND — First Sung Test Song (crew test anthem, 59s)</h2>
       <audio controls preload="metadata" src="sg-ai-band-test-song.mp3"></audio>
+          <button class="fav" type="button" aria-label="Favourite">&#9829;</button>
     </section>
-
+</div>
     <p class="foot">
       Cooked with ACE-Step v1.5 (open-source) on a CPU kitchen — about 16 minutes per song.<br>
       Free and open-source, always. &copy; 2026 Nick Santiago · QUENNE Initiative
     </p>
+<p class="foot">Songs you play are kept on this device and can play again without signal.<br>再生した曲はこの端末に保存され、電波がなくてももう一度聞けます。</p>
   </main>
 
   <a class="returnbottom" href="https://nickjaimes.github.io/SG-UNIVERSITY/">&#8592; RETURN TO THE UNIVERSITY ・ 大学へ戻る</a>
+
+  <div id="playerbar">
+    <div id="pb-title">Tap a song to play &#9834;</div>
+    <div class="pb-row">
+      <button class="pb-btn" id="pb-prev" type="button" aria-label="Previous song">&#9198;</button>
+      <button class="pb-btn main" id="pb-play" type="button" aria-label="Play or pause">&#9654;</button>
+      <button class="pb-btn" id="pb-next" type="button" aria-label="Next song">&#9197;</button>
+      <span class="pb-time" id="pb-cur">0:00</span>
+      <input id="pb-seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+      <span class="pb-time" id="pb-dur">0:00</span>
+      <label class="pb-sleep">&#128164; <select id="pb-timer" aria-label="Sleep timer">
+        <option value="0">Timer off</option><option value="15">15 min</option>
+        <option value="30">30 min</option><option value="60">60 min</option>
+      </select></label>
+    </div>
+  </div>
+
   <script>
-    // Three ways to listen: tap one song; PLAY ALL — one push, every song follows;
-    // REPEAT ALL — when the last song ends, the first one begins again.
+    // QUENNE-MUSIC player: one engine for every way to listen.
+    // Tap a song - PLAY ALL - REPEAT ALL - Start Here - the player bar:
+    // they all drive the same 176 songs in shelf order.
     (function(){
       var players = Array.prototype.slice.call(document.querySelectorAll('audio'));
+      var sections = players.map(function(p){ return p.closest('.song'); });
+      var titles = sections.map(function(s){ var h = s.querySelector('h2'); return h ? h.textContent : ''; });
       var btnAll = document.getElementById('playAllBtn');
       var btnRep = document.getElementById('repeatBtn');
-      var playAll = false, repeat = false, chaining = false;
-      function setBtns(){
-        btnAll.innerHTML = (playAll && !repeat) ? '&#9632; STOP' : '&#9654; PLAY ALL SONGS &mdash; ONE AFTER ANOTHER';
-        btnRep.innerHTML = repeat ? '&#9632; STOP REPEAT' : '&#128257; REPEAT ALL &mdash; AGAIN AND AGAIN';
+      var pbTitle = document.getElementById('pb-title');
+      var pbPlay = document.getElementById('pb-play');
+      var pbPrev = document.getElementById('pb-prev');
+      var pbNext = document.getElementById('pb-next');
+      var pbSeek = document.getElementById('pb-seek');
+      var pbCur = document.getElementById('pb-cur');
+      var pbDur = document.getElementById('pb-dur');
+      var pbTimer = document.getElementById('pb-timer');
+      var mode = 'single'; // 'single' | 'all' | 'repeat'
+      var current = -1, chaining = false, seeking = false;
+      var sleepId = null;
+
+      function fmt(t){
+        if(!isFinite(t) || t < 0){ t = 0; }
+        var m = Math.floor(t / 60), s = Math.floor(t % 60);
+        return m + ':' + (s < 10 ? '0' : '') + s;
       }
-      function stopAll(){
-        playAll = false; repeat = false;
-        players.forEach(function(q){ q.pause(); });
-        setBtns();
+      function setBtns(){
+        btnAll.innerHTML = (mode === 'all') ? '&#9632; STOP' : '&#9654; PLAY ALL SONGS &mdash; ONE AFTER ANOTHER';
+        btnRep.innerHTML = (mode === 'repeat') ? '&#9632; STOP REPEAT' : '&#128257; REPEAT ALL &mdash; AGAIN AND AGAIN';
+      }
+      function syncBar(){
+        if(current >= 0){
+          pbTitle.textContent = titles[current];
+          pbPlay.innerHTML = players[current].paused ? '&#9654;' : '&#10073;&#10073;';
+        } else {
+          pbTitle.textContent = 'Tap a song to play \u266A';
+          pbPlay.innerHTML = '&#9654;';
+        }
+      }
+      function pocket(p){
+        // Offline pocket: first time a song plays, keep a copy on this device.
+        try{
+          if(!('caches' in window)){ return; }
+          var src = p.getAttribute('src');
+          caches.open('qm-songs').then(function(c){
+            c.match(src).then(function(hit){
+              if(!hit){ fetch(src).then(function(r){ if(r && r.ok){ c.put(src, r.clone()); } }).catch(function(){}); }
+            });
+          }).catch(function(){});
+        }catch(e){}
+      }
+      function playAt(i, scroll){
+        if(i < 0 || i >= players.length){ return; }
+        players.forEach(function(q, j){ if(j !== i && !q.paused){ q.pause(); } });
+        current = i; chaining = true;
+        var p = players[i];
+        var pr = p.play();
+        if(pr && pr.catch){ pr.catch(function(){}); }
+        chaining = false;
+        pocket(p);
+        if(scroll){ sections[i].scrollIntoView({block:'center', behavior:'smooth'}); }
+        syncBar();
+      }
+      function stopChain(){
+        mode = 'single'; setBtns();
       }
       btnAll.addEventListener('click', function(){
-        if(playAll || repeat){ stopAll(); }
-        else { playAll = true; repeat = false; setBtns(); if(players[0]){ chaining = true; players[0].play(); } }
+        if(mode === 'all' || mode === 'repeat'){ players.forEach(function(q){ q.pause(); }); mode = 'single'; setBtns(); syncBar(); }
+        else { mode = 'all'; setBtns(); playAt(0, true); }
       });
       btnRep.addEventListener('click', function(){
-        if(repeat){ stopAll(); }
-        else { repeat = true; playAll = true; setBtns(); if(players[0]){ chaining = true; players[0].play(); } }
+        if(mode === 'repeat'){ players.forEach(function(q){ q.pause(); }); mode = 'single'; setBtns(); syncBar(); }
+        else { mode = 'repeat'; setBtns(); playAt(0, true); }
       });
       players.forEach(function(p, i){
         p.addEventListener('play', function(){
           players.forEach(function(q){ if(q !== p && !q.paused){ q.pause(); } });
-          if(chaining){ chaining = false; }
-          else if(playAll || repeat){ playAll = false; repeat = false; setBtns(); }
+          if(current !== i){ current = i; if(!chaining){ stopChain(); } }
+          pocket(p);
+          syncBar();
         });
+        p.addEventListener('pause', function(){ if(current === i){ syncBar(); } });
         p.addEventListener('ended', function(){
-          if(!playAll && !repeat){ return; }
-          var next = players[i + 1];
-          chaining = true;
-          setTimeout(function(){ chaining = chaining; }, 10);
-          if(next){ next.play(); next.scrollIntoView({block:'center', behavior:'smooth'}); }
-          else if(repeat){ players[0].play(); players[0].scrollIntoView({block:'center', behavior:'smooth'}); }
-          else { playAll = false; setBtns(); chaining = false; }
+          if(mode === 'all' || mode === 'repeat'){
+            if(i + 1 < players.length){ playAt(i + 1, true); }
+            else if(mode === 'repeat'){ playAt(0, true); }
+            else { mode = 'single'; setBtns(); syncBar(); }
+          } else { syncBar(); }
+        });
+        p.addEventListener('timeupdate', function(){
+          if(current === i && !seeking){
+            if(p.duration){ pbSeek.value = Math.floor(1000 * p.currentTime / p.duration); }
+            pbCur.textContent = fmt(p.currentTime);
+          }
+        });
+        p.addEventListener('loadedmetadata', function(){
+          if(current === i){ pbDur.textContent = fmt(p.duration); }
         });
       });
+      pbPlay.addEventListener('click', function(){
+        if(current < 0){ playAt(0, false); return; }
+        var p = players[current];
+        if(p.paused){ var pr = p.play(); if(pr && pr.catch){ pr.catch(function(){}); } }
+        else { p.pause(); }
+        syncBar();
+      });
+      pbPrev.addEventListener('click', function(){ if(current > 0){ playAt(current - 1, true); } });
+      pbNext.addEventListener('click', function(){ if(current >= 0 && current + 1 < players.length){ playAt(current + 1, true); } });
+      pbSeek.addEventListener('input', function(){
+        if(current < 0){ return; }
+        var p = players[current];
+        if(p.duration){ seeking = true; p.currentTime = p.duration * pbSeek.value / 1000; pbCur.textContent = fmt(p.currentTime); seeking = false; }
+      });
+      pbTimer.addEventListener('change', function(){
+        if(sleepId){ clearInterval(sleepId); sleepId = null; }
+        var mins = parseInt(pbTimer.value, 10);
+        if(mins > 0){
+          var end = Date.now() + mins * 60000;
+          sleepId = setInterval(function(){
+            if(Date.now() >= end){
+              clearInterval(sleepId); sleepId = null;
+              if(current >= 0){ players[current].pause(); }
+              pbTimer.value = '0'; syncBar();
+            }
+          }, 1000);
+        }
+      });
+      // Start Here: scroll to the real card and play it.
+      Array.prototype.forEach.call(document.querySelectorAll('.startbtn'), function(b){
+        b.addEventListener('click', function(){
+          var num = b.getAttribute('data-goto');
+          var sec = document.getElementById('song-' + num);
+          if(!sec){ return; }
+          var idx = sections.indexOf(sec);
+          if(idx >= 0){ stopChain(); playAt(idx, true); }
+        });
+      });
+      // Search + favourites.
+      var searchBox = document.getElementById('searchBox');
+      var favChip = document.getElementById('favChip');
+      var favOnly = false, favs = {};
+      try{ (JSON.parse(localStorage.getItem('qm-favs') || '[]')).forEach(function(n){ favs[n] = true; }); }catch(e){}
+      function saveFavs(){
+        try{ localStorage.setItem('qm-favs', JSON.stringify(Object.keys(favs).map(function(k){ return parseInt(k, 10); }))); }catch(e){}
+      }
+      function applyFilters(){
+        var q = (searchBox.value || '').toLowerCase();
+        sections.forEach(function(s, i){
+          var num = s.getAttribute('data-num');
+          var matchQ = !q || titles[i].toLowerCase().indexOf(q) >= 0;
+          var matchF = !favOnly || favs[num];
+          s.style.display = (matchQ && matchF) ? '' : 'none';
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('.room'), function(r){
+          var anySong = false;
+          Array.prototype.forEach.call(r.querySelectorAll('.song'), function(s){ if(s.style.display !== 'none'){ anySong = true; } });
+          var anyStart = false;
+          Array.prototype.forEach.call(r.querySelectorAll('.startbtn'), function(b){
+            var sec = document.getElementById('song-' + b.getAttribute('data-goto'));
+            var show = sec && sec.style.display !== 'none';
+            b.style.display = show ? '' : 'none';
+            if(show){ anyStart = true; }
+          });
+          r.style.display = (anySong || anyStart) ? '' : 'none';
+        });
+      }
+      sections.forEach(function(s){
+        var btn = s.querySelector('.fav');
+        var num = s.getAttribute('data-num');
+        if(favs[num]){ btn.classList.add('on'); }
+        btn.addEventListener('click', function(){
+          if(favs[num]){ delete favs[num]; btn.classList.remove('on'); }
+          else { favs[num] = true; btn.classList.add('on'); }
+          saveFavs();
+          if(favOnly){ applyFilters(); }
+        });
+      });
+      searchBox.addEventListener('input', applyFilters);
+      favChip.addEventListener('click', function(){
+        favOnly = !favOnly;
+        favChip.classList.toggle('on', favOnly);
+        applyFilters();
+      });
+      setBtns(); syncBar();
     })();
+  </script>
+  <script>
+    // Offline pocket: register the service worker. If it fails, the page
+    // works exactly as before.
+    if('serviceWorker' in navigator){
+      window.addEventListener('load', function(){
+        navigator.serviceWorker.register('sw.js').catch(function(){});
+      });
+    }
   </script>
 </body>
 </html>
