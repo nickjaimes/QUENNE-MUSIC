@@ -152,4 +152,27 @@
 | `neon-over-roppongi.mp3` | Neon Over Roppongi — the founder's own song, from his Jukebox library (3m43s, light copy) |
 | `roppongi-no-neon.mp3` | 六本木のネオン — the founder's own song, from his Jukebox library (2m17s, light copy) |
 
+| `architects-of-the-future.mp3` | Architects of the Future — the founder's own song, from his Jukebox library (2m55s, light copy) |
+| `captains-declaration.mp3` | CAPTAIN's DECLARATION — the founder's own song, from his Jukebox library (2m50s, light copy) |
+| `under-tokyo-skies.mp3` | Under Tokyo Skies — the founder's own song, from his Jukebox library (1m15s, light copy) |
+| `philippine-festival-english.mp3` | PHILIPPINE FESTIVAL — the founder's own song, from his Jukebox library (1m39s, light copy) |
+| `hearts-under-tokyo-skies.mp3` | Hearts Under Tokyo Skies — the founder's own song, from his Jukebox library (2m43s, light copy) |
+| `philippine-festival.mp3` | フィリピンフェスティバル — the founder's own song, from his Jukebox library (2m58s, light copy) |
+| `thank-you-tokyo.mp3` | Thank You, Tokyo — the founder's own song, from his Jukebox library (2m04s, light copy) |
+| `starlight-fever.mp3` | Starlight Fever — the founder's own song, from his Jukebox library (2m47s, light copy) |
+| `savor-the-fiesta.mp3` | Savor the Fiesta — the founder's own song, from his Jukebox library (3m09s, light copy) |
+| `living-heroes.mp3` | Living Heroes — the founder's own song, from his Jukebox library (2m12s, light copy) |
+| `hajimete-no-hikari.mp3` | はじめてのひかり（1さいのうた） — the founder's own song, from his Jukebox library (1m50s, light copy) |
+| `my-sweet-melody.mp3` | My Sweet Melody — the founder's own song, from his Jukebox library (1m58s, light copy) |
+| `little-star-in-december.mp3` | Little Star in December — the founder's own song, from his Jukebox library (2m40s, light copy) |
+| `wishes-for-noryel.mp3` | Wishes for Noryel — the founder's own song, from his Jukebox library (1m59s, light copy) |
+| `noryels-light.mp3` | Noryel's Light — the founder's own song, from his Jukebox library (2m32s, light copy) |
+| `winter-call.mp3` | Winter Call — the founder's own song, from his Jukebox library (4m03s, light copy) |
+| `liwanag-hali-sa-bituon-kan-amihan.mp3` | Liwanag Hali sa Bituon kan Amihan — the founder's own song, from his Jukebox library (2m54s, light copy) |
+| `noryel-liwanag-version.mp3` | Noryel (Liwanag Version) — the founder's own song, from his Jukebox library (2m26s, light copy) |
+| `pirmi-kang-matibay.mp3` | Pirmi Kang Matibay — the founder's own song, from his Jukebox library (2m00s, light copy) |
+| `one-voice-one-path.mp3` | One Voice, One Path — the founder's own song, from his Jukebox library (3m05s, light copy) |
+| `stars-in-the-north.mp3` | Stars in the North — the founder's own song, from his Jukebox library (2m26s, light copy) |
+| `liwanag-na-binago.mp3` | Liwanag Na Binago — the founder's own song, from his Jukebox library (2m40s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
