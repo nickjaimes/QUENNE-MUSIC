@@ -152,64 +152,64 @@
 | `neon-over-roppongi.mp3` | Neon Over Roppongi — the founder's own song, from his Jukebox library (3m43s, light copy) |
 | `roppongi-no-neon.mp3` | 六本木のネオン — the founder's own song, from his Jukebox library (2m17s, light copy) |
 
-| `from-the-ashes-we-rise.mp3` | From the Ashes We Rise — Serve, guide, save, protect — the oath we keep, no regrets
-| `guardian-of-tomorrow.mp3` | Guardian of Tomorrow — Technology with a heart for us all — hope for all, safety for the lost
-| `noryel-is-born.mp3` | NORYEL Is Born — A new dawn rises, a guiding light — Noryel is born
-| `maryjane-and-noryel.mp3` | Maryjane and Noryel — Mary Jane, my medicine, my light — and Noryel, my guiding star
-| `this-is-my-life.mp3` | This Is My Life — English twin — my story, my fight; every scar I wear with pride
-| `kore-ga-watashi-no-jinsei.mp3` | これが私の人生 — Japanese: This Is My Life — 影を越えて光を探す
-| `stand-forward-third-version.mp3` | Stand Forward (Third Version) — Don't look away — every scar is a map, they say
-| `ikot-ng-buhay.mp3` | Ikot ng Buhay — Tagalog: The Wheel of Life — hawak mo ang manibela ng iyong bukas
-| `2025.mp3` | 2025 — For his father — twenty-five, I'll never let go; three weeks of happiness
-| `honor-thy-mother.mp3` | Honor Thy Mother — She stood as a father, a sister, a friend — whisper her name
-| `tomorrow-where-are-you.mp3` | Tomorrow, Where Are You — A working man's song — waking up at five, longing for your light
-| `stand-forward-second-version.mp3` | Stand Forward (Second Version) — Head held high, spirit won't die — stand forward, never ask why
-| `into-the-unknown.mp3` | Into the Unknown — English sister of Sa Habang Panahon — hand in hand we make the vow
-| `sa-habang-panahon.mp3` | Sa Habang Panahon — Tagalog: For All Time — magkahawak kamay, walang takot
-| `feather-in-the-wind.mp3` | Feather in the Wind — Searching for calm — I dream of a place where the air stands still
-| `through-the-shadows.mp3` | Through the Shadows — Through the fire, through the fall — through the shadows to find you
-| `stand-forward.mp3` | Stand Forward — Stand forward, stand tall — this is who we're meant to be
-| `through-shadows-and-storms.mp3` | Through Shadows and Storms — We rise from the ashes — roots this deep, they never end
-| `conscience-our-guiding-light.mp3` | Conscience, Our Guiding Light — Loving, caring, helping all — together we'll rise, we'll never fall
-| `the-power-of-words.mp3` | The Power of Words — A whisper can build a bridge or tear it down — make them count
-| `the-weight-of-words.mp3` | The Weight of Words — Words can heal or break us all — choose with care, let kindness guide
-| `always-love-you-ma.mp3` | Always Love You, Ma — For his mother — you're my moon, my north star
-| `like-love-marry-family.mp3` | Like, Love, Marry, Family — Four little words — the chain that binds and sets me free
-| `four-cycles-of-life.mp3` | Four Cycles of Life — Born with a cry, love, marry, family — wisdom etched in lines
-| `dance-in-the-rain.mp3` | Dance in the Rain — Live it loud or not at all — hold them close before they fade into the night
-| `apple-of-my-eye.mp3` | Apple of My Eye — You are the apple of my eye — through every storm it's you I find
-| `life-in-the-province.mp3` | Life in the Province — Simple and free — rich with less, wanting no more
-| `shadows-beneath-the-tree.mp3` | Shadows Beneath the Tree — A quiet song — where the world lets me be
-| `timeless-flame.mp3` | Timeless Flame — Hope is the sun in weary skies — strength for the tired soul
-| `bleeding-strength.mp3` | Bleeding Strength — My bleeding makes me stand — I wanna see the greener light
-| `steadfast-heart.mp3` | Steadfast Heart — Armor up with hope, with grit — don't let shadows make you quit
-| `echoes-of-growing-up.mp3` | Echoes of Growing Up — Backyard forts and firefly nights — I still hear the laughter bloom
-| `resurrect-my-soul.mp3` | Resurrect My Soul — A tired man's cry — help me breathe, help me rise
-| `heroes-in-the-dance.mp3` | Heroes in the Dance — Festival dancers — tonight no tears to hide
-| `half-my-life-in-two-lands.mp3` | Half My Life in Two Lands — English version — Philippines in my heart, Japan in my hand
-| `camiguin-island-of-light.mp3` | Camiguin Island of Light — Cebuano twin of Two Homelands — where I first saw the light
-| `futatsu-no-furusato.mp3` | 二つの故郷 — Japanese: Two Homelands — Camiguin and Japan
-| `stronger-at-54.mp3` | Stronger at 54 — Stronger, wiser, fire in my core — this shield is for humanity
-| `waterfalls-of-thought.mp3` | Waterfalls of Thought — A waterfall of thought (voice note carried chants only — music only)
-| `friday-freedom.mp3` | Friday Freedom — Friday night, chains undone — freedom tastes like this heartbeat
-| `footprints-in-the-concrete.mp3` | Footprints in the Concrete — Footprints in the sand fade — footprints in the concrete stay
-| `digital-flares.mp3` | Digital Flares — Blueprints fading but the vision stays
-| `beacon-in-the-storm.mp3` | Beacon in the Storm — Reality struck, but I won't let it go
-| `the-sentinel.mp3` | The Sentinel — The watchman song (voice-note words could not be heard clearly — music only)
-| `sg-core-os-anthem.mp3` | SG Core OS Anthem — SG Core is the guardian we trust
-| `guardians-shield.mp3` | Guardian's Shield — English twin of ニック・サンティアゴ — Nick Santiago, rising from the ground
-| `nick-santiago.mp3` | ニック・サンティアゴ — Japanese song about Nick — turning pain to power, finding hope
-| `one-guardian-together.mp3` | One Guardian Together — Fleet anthem — every app a heartbeat, every app a soul
-| `the-guardian-rises.mp3` | The Guardian Rises — The fuller twin of The Core Awakens
-| `the-core-awakens.mp3` | The Core Awakens — The beginning of the Core
-| `the-guardian.mp3` | The Guardian — SAFEWAY GUARDIAN anthem — the dream will never die
-| `pulse-of-light.mp3` | Pulse of Light — SG anthem — saving the world, our pulse of light
-| `hybrid-soul.mp3` | Hybrid Soul — Where does man end, and where begin?
-| `ahead-of-the-storm.mp3` | Ahead of the Storm — Shield anthem — we are the shield ahead of the storm
-| `rise-and-learn.mp3` | Rise and Learn — When problems arise, we don't break, we burn
-| `the-dedication-to-humanity.mp3` | The DEDICATION TO HUMANITY — We wrote the promise, not for gold, but for a story yet untold
-| `trabajo-duro.mp3` | Trabajo Duro — Spanish: Hard Work — pero sigo aquí sin perder mi valor
-| `the-open-source-family.mp3` | THE OPEN SOURCE FAMILY — Guardians of the code — no paywall here, no greed
+| `from-the-ashes-we-rise.mp3` | From the Ashes We Rise — Serve, guide, save, protect — the oath we keep, no regrets (3m35s, light copy) |
+| `guardian-of-tomorrow.mp3` | Guardian of Tomorrow — Technology with a heart for us all — hope for all, safety for the lost (2m41s, light copy) |
+| `noryel-is-born.mp3` | NORYEL Is Born — A new dawn rises, a guiding light — Noryel is born (2m23s, light copy) |
+| `maryjane-and-noryel.mp3` | Maryjane and Noryel — Mary Jane, my medicine, my light — and Noryel, my guiding star (2m38s, light copy) |
+| `this-is-my-life.mp3` | This Is My Life — English twin — my story, my fight; every scar I wear with pride (2m42s, light copy) |
+| `kore-ga-watashi-no-jinsei.mp3` | これが私の人生 — Japanese: This Is My Life — 影を越えて光を探す (2m09s, light copy) |
+| `stand-forward-third-version.mp3` | Stand Forward (Third Version) — Don't look away — every scar is a map, they say (2m12s, light copy) |
+| `ikot-ng-buhay.mp3` | Ikot ng Buhay — Tagalog: The Wheel of Life — hawak mo ang manibela ng iyong bukas (3m19s, light copy) |
+| `2025.mp3` | 2025 — For his father — twenty-five, I'll never let go; three weeks of happiness (2m46s, light copy) |
+| `honor-thy-mother.mp3` | Honor Thy Mother — She stood as a father, a sister, a friend — whisper her name (3m24s, light copy) |
+| `tomorrow-where-are-you.mp3` | Tomorrow, Where Are You — A working man's song — waking up at five, longing for your light (3m10s, light copy) |
+| `stand-forward-second-version.mp3` | Stand Forward (Second Version) — Head held high, spirit won't die — stand forward, never ask why (2m52s, light copy) |
+| `into-the-unknown.mp3` | Into the Unknown — English sister of Sa Habang Panahon — hand in hand we make the vow (3m47s, light copy) |
+| `sa-habang-panahon.mp3` | Sa Habang Panahon — Tagalog: For All Time — magkahawak kamay, walang takot (3m05s, light copy) |
+| `feather-in-the-wind.mp3` | Feather in the Wind — Searching for calm — I dream of a place where the air stands still (3m00s, light copy) |
+| `through-the-shadows.mp3` | Through the Shadows — Through the fire, through the fall — through the shadows to find you (3m36s, light copy) |
+| `stand-forward.mp3` | Stand Forward — Stand forward, stand tall — this is who we're meant to be (2m48s, light copy) |
+| `through-shadows-and-storms.mp3` | Through Shadows and Storms — We rise from the ashes — roots this deep, they never end (3m33s, light copy) |
+| `conscience-our-guiding-light.mp3` | Conscience, Our Guiding Light — Loving, caring, helping all — together we'll rise, we'll never fall (2m49s, light copy) |
+| `the-power-of-words.mp3` | The Power of Words — A whisper can build a bridge or tear it down — make them count (2m59s, light copy) |
+| `the-weight-of-words.mp3` | The Weight of Words — Words can heal or break us all — choose with care, let kindness guide (3m01s, light copy) |
+| `always-love-you-ma.mp3` | Always Love You, Ma — For his mother — you're my moon, my north star (2m59s, light copy) |
+| `like-love-marry-family.mp3` | Like, Love, Marry, Family — Four little words — the chain that binds and sets me free (2m48s, light copy) |
+| `four-cycles-of-life.mp3` | Four Cycles of Life — Born with a cry, love, marry, family — wisdom etched in lines (2m36s, light copy) |
+| `dance-in-the-rain.mp3` | Dance in the Rain — Live it loud or not at all — hold them close before they fade into the night (3m06s, light copy) |
+| `apple-of-my-eye.mp3` | Apple of My Eye — You are the apple of my eye — through every storm it's you I find (1m45s, light copy) |
+| `life-in-the-province.mp3` | Life in the Province — Simple and free — rich with less, wanting no more (3m10s, light copy) |
+| `shadows-beneath-the-tree.mp3` | Shadows Beneath the Tree — A quiet song — where the world lets me be (3m50s, light copy) |
+| `timeless-flame.mp3` | Timeless Flame — Hope is the sun in weary skies — strength for the tired soul (2m45s, light copy) |
+| `bleeding-strength.mp3` | Bleeding Strength — My bleeding makes me stand — I wanna see the greener light (3m00s, light copy) |
+| `steadfast-heart.mp3` | Steadfast Heart — Armor up with hope, with grit — don't let shadows make you quit (2m20s, light copy) |
+| `echoes-of-growing-up.mp3` | Echoes of Growing Up — Backyard forts and firefly nights — I still hear the laughter bloom (3m17s, light copy) |
+| `resurrect-my-soul.mp3` | Resurrect My Soul — A tired man's cry — help me breathe, help me rise (2m53s, light copy) |
+| `heroes-in-the-dance.mp3` | Heroes in the Dance — Festival dancers — tonight no tears to hide (3m43s, light copy) |
+| `half-my-life-in-two-lands.mp3` | Half My Life in Two Lands — English version — Philippines in my heart, Japan in my hand (2m44s, light copy) |
+| `camiguin-island-of-light.mp3` | Camiguin Island of Light — Cebuano twin of Two Homelands — where I first saw the light (3m44s, light copy) |
+| `futatsu-no-furusato.mp3` | 二つの故郷 — Japanese: Two Homelands — Camiguin and Japan (3m26s, light copy) |
+| `stronger-at-54.mp3` | Stronger at 54 — Stronger, wiser, fire in my core — this shield is for humanity (2m08s, light copy) |
+| `waterfalls-of-thought.mp3` | Waterfalls of Thought — A waterfall of thought (voice note carried chants only — music only) (2m25s, light copy) |
+| `friday-freedom.mp3` | Friday Freedom — Friday night, chains undone — freedom tastes like this heartbeat (2m27s, light copy) |
+| `footprints-in-the-concrete.mp3` | Footprints in the Concrete — Footprints in the sand fade — footprints in the concrete stay (2m27s, light copy) |
+| `digital-flares.mp3` | Digital Flares — Blueprints fading but the vision stays (2m46s, light copy) |
+| `beacon-in-the-storm.mp3` | Beacon in the Storm — Reality struck, but I won't let it go (3m34s, light copy) |
+| `the-sentinel.mp3` | The Sentinel — The watchman song (voice-note words could not be heard clearly — music only) (4m07s, light copy) |
+| `sg-core-os-anthem.mp3` | SG Core OS Anthem — SG Core is the guardian we trust (1m54s, light copy) |
+| `guardians-shield.mp3` | Guardian's Shield — English twin of ニック・サンティアゴ — Nick Santiago, rising from the ground (2m53s, light copy) |
+| `nick-santiago.mp3` | ニック・サンティアゴ — Japanese song about Nick — turning pain to power, finding hope (1m56s, light copy) |
+| `one-guardian-together.mp3` | One Guardian Together — Fleet anthem — every app a heartbeat, every app a soul (2m10s, light copy) |
+| `the-guardian-rises.mp3` | The Guardian Rises — The fuller twin of The Core Awakens (3m54s, light copy) |
+| `the-core-awakens.mp3` | The Core Awakens — The beginning of the Core (1m40s, light copy) |
+| `the-guardian.mp3` | The Guardian — SAFEWAY GUARDIAN anthem — the dream will never die (3m07s, light copy) |
+| `pulse-of-light.mp3` | Pulse of Light — SG anthem — saving the world, our pulse of light (2m24s, light copy) |
+| `hybrid-soul.mp3` | Hybrid Soul — Where does man end, and where begin? (3m35s, light copy) |
+| `ahead-of-the-storm.mp3` | Ahead of the Storm — Shield anthem — we are the shield ahead of the storm (3m02s, light copy) |
+| `rise-and-learn.mp3` | Rise and Learn — When problems arise, we don't break, we burn (2m40s, light copy) |
+| `the-dedication-to-humanity.mp3` | The DEDICATION TO HUMANITY — We wrote the promise, not for gold, but for a story yet untold (2m45s, light copy) |
+| `trabajo-duro.mp3` | Trabajo Duro — Spanish: Hard Work — pero sigo aquí sin perder mi valor (2m51s, light copy) |
+| `the-open-source-family.mp3` | THE OPEN SOURCE FAMILY — Guardians of the code — no paywall here, no greed (2m40s, light copy) |
 | `architects-of-the-future.mp3` | Architects of the Future — the founder's own song, from his Jukebox library (2m55s, light copy) |
 | `captains-declaration.mp3` | CAPTAIN's DECLARATION — the founder's own song, from his Jukebox library (2m50s, light copy) |
 | `under-tokyo-skies.mp3` | Under Tokyo Skies — the founder's own song, from his Jukebox library (1m15s, light copy) |
