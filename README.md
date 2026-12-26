@@ -69,4 +69,6 @@
 | `dust-to-dust.mp3` | Dust to Dust — the founder's own song, from his Jukebox library (3m35s, light copy) |
 | `everlasting-life.mp3` | Everlasting Life — the founder's own song, from his Jukebox library (3m59s, light copy) |
 
+| `hands-held-high.mp3` | Hands Held High — the founder's own song, from his Jukebox library (4m03s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
