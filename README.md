@@ -60,4 +60,6 @@
 
 | `divine-swagger.mp3` | Divine Swagger — the founder's own song, from his Jukebox library (2m26s, light copy) |
 
+| `dominion-dance.mp3` | Dominion Dance — the founder's own song, from his Jukebox library (1m17s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
