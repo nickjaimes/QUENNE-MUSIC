@@ -102,4 +102,13 @@
 | `philippines.mp3` | Philippines — the founder's own song, from his Jukebox library (4m32s, light copy) |
 | `latin-casting.mp3` | Latin Casting — the founder's spoken Latin prayer, from his Jukebox library (2m07s, light copy) |
 
+| `sunday-morning-breakdown.mp3` | Sunday Morning Breakdown — the founder's own song, from his Jukebox library (1m03s, light copy) |
+| `mirror-law.mp3` | Mirror Law — the founder's own song, from his Jukebox library (2m34s, light copy) |
+| `plainly-about-my-father.mp3` | Plainly About My Father — the founder's own song, from his Jukebox library (3m40s, light copy) |
+| `one-and-only-son.mp3` | One And Only Son — the founder's own song, from his Jukebox library (3m50s, light copy) |
+| `never-surrender-run.mp3` | Never Surrender Run — the founder's own song, from his Jukebox library (3m59s, light copy) |
+| `sunshine-soul.mp3` | Sunshine Soul — the founder's own song, from his Jukebox library (1m22s, light copy) |
+| `love-versus-hate.mp3` | Love Versus Hate — the founder's own song, from his Jukebox library (4m02s, light copy) |
+| `expectation-vs-reality.mp3` | Expectation vs Reality — the founder's own song, from his Jukebox library (1m22s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
