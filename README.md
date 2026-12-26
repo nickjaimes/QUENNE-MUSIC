@@ -74,4 +74,7 @@
 | `mahal-kita-noon-pa-man.mp3` | Mahal Kita Noon Pa Man — the founder's own song, from his Jukebox library (2m48s, light copy) |
 | `after-the-storm.mp3` | After the Storm — the founder's own song, from his Jukebox library (5m10s, light copy) |
 
+| `keep-walking-forward.mp3` | Keep Walking Forward — the founder's own song, from his Jukebox library (3m27s, light copy) |
+| `pierce-the-storm.mp3` | Pierce The Storm — the founder's own song, from his Jukebox library (3m56s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
