@@ -64,4 +64,6 @@
 
 | `plainly-about-father.mp3` | Plainly About Father — the founder's own song, from his Jukebox library (4m10s, light copy) |
 
+| `whole-world.mp3` | Whole World — the founder's own song, from his Jukebox library (3m12s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
