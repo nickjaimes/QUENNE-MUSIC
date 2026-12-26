@@ -52,4 +52,6 @@
 
 | `natures-fury.mp3` | Nature's Fury — the founder's own song, from his Jukebox library (2m48s, light copy) |
 
+| `laging-nasa-iyo.mp3` | Laging Nasa Iyo — the founder's own song, from his Jukebox library (4m48s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
