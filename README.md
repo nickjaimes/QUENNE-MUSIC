@@ -48,4 +48,6 @@
 | `from-womb-to-eternity.mp3` | From Womb to Eternity — the founder's own song, from his Jukebox library (5m10s, light copy) |
 | `in-his-hands.mp3` | In His Hands — the founder's own song, from his Jukebox library (3m35s, light copy) |
 
+| `ikaw-ang-dahilan.mp3` | Ikaw ang Dahilan — the founder's own song, from his Jukebox library (4m17s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
