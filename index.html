@@ -119,5 +119,21 @@
       Free and open-source, always. &copy; 2026 Nick Santiago · QUENNE Initiative
     </p>
   </main>
+
+  <script>
+    // Continuous play: when a song ends, the next one on the shelf begins.
+    (function(){
+      var players = Array.prototype.slice.call(document.querySelectorAll('audio'));
+      players.forEach(function(p, i){
+        p.addEventListener('play', function(){
+          players.forEach(function(q){ if(q !== p && !q.paused){ q.pause(); } });
+        });
+        p.addEventListener('ended', function(){
+          var next = players[i + 1];
+          if(next){ next.play(); next.scrollIntoView({block:'center', behavior:'smooth'}); }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
