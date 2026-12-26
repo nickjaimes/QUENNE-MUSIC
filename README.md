@@ -62,4 +62,6 @@
 
 | `dominion-dance.mp3` | Dominion Dance — the founder's own song, from his Jukebox library (1m17s, light copy) |
 
+| `plainly-about-father.mp3` | Plainly About Father — the founder's own song, from his Jukebox library (4m10s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
