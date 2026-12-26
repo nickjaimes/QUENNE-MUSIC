@@ -41,4 +41,6 @@
 
 | `faithful-always.mp3` | Faithful Always — the founder's own song, from his Jukebox library (4m28s, light copy) |
 
+| `treasure-chest.mp3` | Treasure Chest — the founder's own song, from his Jukebox library (2m44s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
