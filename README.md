@@ -39,4 +39,6 @@
 
 | `temples-of-fire.mp3` | Temples of Fire — the founder's own song, from his Jukebox library (3m45s, light copy) |
 
+| `faithful-always.mp3` | Faithful Always — the founder's own song, from his Jukebox library (4m28s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
