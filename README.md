@@ -34,4 +34,7 @@
 | `live-for-the-sake-of-others.mp3` | Live for the Sake of Others — the founder's own song, from his Jukebox library (3m00s, light copy) |
 | `the-seventh-day.mp3` | The Seventh Day — the founder's own song, from his Jukebox library (3m52s, light copy) |
 
+| `prayer.mp3` | Prayer — the founder's own song, from his Jukebox library (4m20s, light copy) |
+| `our-father.mp3` | Our Father — the founder's own song, from his Jukebox library (4m18s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
