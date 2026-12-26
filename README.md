@@ -58,4 +58,6 @@
 
 | `unseen-eternal.mp3` | Unseen Eternal — the founder's own song, from his Jukebox library (4m12s, light copy) |
 
+| `divine-swagger.mp3` | Divine Swagger — the founder's own song, from his Jukebox library (2m26s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
