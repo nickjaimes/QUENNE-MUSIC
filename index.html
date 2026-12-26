@@ -19,14 +19,12 @@
     background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,var(--navy) 100%);
     color:var(--paper);
     min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:24px 16px;
+    padding:110px 16px 24px;
   }
   .card{
     max-width:680px;
     width:100%;
+    margin:0 auto;
     border:3px double var(--gold);
     border-radius:14px;
     padding:40px 32px;
@@ -60,10 +58,13 @@
     p.lede{font-size:17px;}
   }
 
-  .returnbar{position:fixed;top:14px;left:14px;z-index:99;display:inline-block;background:var(--gold);color:#0a1230;font-weight:bold;font-size:20px;padding:14px 22px;border-radius:12px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.5);border:2px solid #0a1230;}
+  .returnbar{position:fixed;top:14px;left:50%;transform:translateX(-50%);text-align:center;z-index:99;display:inline-block;background:var(--gold);color:#0a1230;font-weight:bold;font-size:20px;padding:14px 22px;border-radius:12px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.5);border:2px solid #0a1230;}
   .returnbar:hover{background:var(--gold-light);}
   .returnbottom{display:inline-block;margin-top:28px;background:var(--gold);color:#0a1230;font-weight:bold;font-size:20px;padding:14px 22px;border-radius:12px;text-decoration:none;border:2px solid #0a1230;}
   .returnbottom:hover{background:var(--gold-light);}
+
+  html,body{overflow-x:clip;}
+  audio{max-width:100%;}
 </style>
 </head>
 <body>
