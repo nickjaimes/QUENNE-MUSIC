@@ -121,4 +121,17 @@
 | `asa-ka-karon.mp3` | Asa Ka Karon — the founder's own song, from his Jukebox library (4m22s, light copy) |
 | `idad-singkwenta.mp3` | Idad Singkwenta — the founder's own song, from his Jukebox library (3m52s, light copy) |
 
+| `stand-till-the-end.mp3` | Stand Till The End — the founder's own song, from his Jukebox library (2m37s, light copy) |
+| `runway-of-dreams.mp3` | Runway Of Dreams — the founder's own song, from his Jukebox library (3m20s, light copy) |
+| `haneda-sky-carousel.mp3` | Haneda Sky Carousel — the founder's own song, from his Jukebox library (3m05s, light copy) |
+| `sakura-sky.mp3` | Sakura Sky — the founder's own song, from his Jukebox library (2m01s, light copy) |
+| `when-sakura-falls.mp3` | When Sakura Falls — the founder's own song, from his Jukebox library (2m23s, light copy) |
+| `sakura-you-lift-us.mp3` | Sakura, You Lift Us — the founder's own song, from his Jukebox library (2m38s, light copy) |
+| `tokyo-station-afternoon.mp3` | Tokyo Station Afternoon — the founder's own song, from his Jukebox library (2m54s, light copy) |
+| `ginto-aking-pag-asa.mp3` | Ginto Aking Pag-asa — the founder's own song, from his Jukebox library (3m01s, light copy) |
+| `karunungan.mp3` | Karunungan — the founder's own song, from his Jukebox library (2m42s, light copy) |
+| `wild-ride.mp3` | Wild Ride — the founder's own song, from his Jukebox library (1m25s, light copy) |
+| `sea-of-tulips.mp3` | Sea of Tulips — the founder's own song, from his Jukebox library (2m45s, light copy) |
+| `aron-lang-mabuhi.mp3` | Aron Lang Mabuhi — the founder's own song, from his Jukebox library (4m27s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
