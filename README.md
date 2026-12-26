@@ -43,4 +43,6 @@
 
 | `treasure-chest.mp3` | Treasure Chest — the founder's own song, from his Jukebox library (2m44s, light copy) |
 
+| `treasure-in-my-chest.mp3` | Treasure In My Chest — the founder's own song, from his Jukebox library (4m08s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
