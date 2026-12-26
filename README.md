@@ -91,4 +91,9 @@
 | `sweetness-stayed.mp3` | Sweetness Stayed — the founder's own song, from his Jukebox library (3m45s, light copy) |
 | `salt-in-your-wake.mp3` | Salt in Your Wake — the founder's own song, from his Jukebox library (4m12s, light copy) |
 
+| `i-love-you-lord.mp3` | I Love You Lord — the founder's own song, from his Jukebox library (3m44s, light copy) |
+| `short-sweet-river.mp3` | Short Sweet River — the founder's own song, from his Jukebox library (3m44s, light copy) |
+| `minimalist-lifestyle.mp3` | Minimalist Lifestyle — the founder's own song, from his Jukebox library (1m59s, light copy) |
+| `our-father-above.mp3` | Our Father Above — the founder's own song, from his Jukebox library (3m39s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
