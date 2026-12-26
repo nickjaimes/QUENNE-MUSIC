@@ -84,4 +84,7 @@
 | `prayer-of-protection.mp3` | Prayer of Protection — the founder's spoken prayer, from his Jukebox library (3m05s, light copy) |
 | `around-us.mp3` | Around Us — the founder's own song, from his Jukebox library (4m28s, light copy) |
 
+| `saturday-favorite-day.mp3` | Saturday Favorite Day — the founder's own song, from his Jukebox library (3m22s, light copy) |
+| `sense-of-wonder.mp3` | Sense of Wonder — the founder's own piece, from his Jukebox library (0m57s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
