@@ -80,4 +80,8 @@
 | `yokohama-glow.mp3` | Yokohama Glow — the founder's own song, from his Jukebox library (2m54s, light copy) |
 | `enoshima-train-ride.mp3` | Enoshima Train Ride — the founder's own song, from his Jukebox library (3m18s, light copy) |
 
+| `sunday-to-kamakura.mp3` | Sunday to Kamakura — the founder's own song, from his Jukebox library (3m41s, light copy) |
+| `prayer-of-protection.mp3` | Prayer of Protection — the founder's spoken prayer, from his Jukebox library (3m05s, light copy) |
+| `around-us.mp3` | Around Us — the founder's own song, from his Jukebox library (4m28s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
