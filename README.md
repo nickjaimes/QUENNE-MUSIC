@@ -111,4 +111,7 @@
 | `love-versus-hate.mp3` | Love Versus Hate — the founder's own song, from his Jukebox library (4m02s, light copy) |
 | `expectation-vs-reality.mp3` | Expectation vs Reality — the founder's own song, from his Jukebox library (1m22s, light copy) |
 
+| `greener-pasture.mp3` | Greener Pasture — the founder's own song, from his Jukebox library (4m14s, light copy) |
+| `destiny.mp3` | Destiny — the founder's own song, from his Jukebox library (2m47s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
