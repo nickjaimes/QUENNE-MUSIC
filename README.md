@@ -54,4 +54,6 @@
 
 | `laging-nasa-iyo.mp3` | Laging Nasa Iyo — the founder's own song, from his Jukebox library (4m48s, light copy) |
 
+| `never-pass-away.mp3` | Never Pass Away — the founder's own song, from his Jukebox library (4m09s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
