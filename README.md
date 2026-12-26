@@ -96,4 +96,10 @@
 | `minimalist-lifestyle.mp3` | Minimalist Lifestyle — the founder's own song, from his Jukebox library (1m59s, light copy) |
 | `our-father-above.mp3` | Our Father Above — the founder's own song, from his Jukebox library (3m39s, light copy) |
 
+| `natures-treasure.mp3` | Nature's Treasure — the founder's own song, from his Jukebox library (3m56s, light copy) |
+| `true-treasure.mp3` | True Treasure — the founder's own song, from his Jukebox library (3m00s, light copy) |
+| `okutama-adventure.mp3` | Okutama Adventure — the founder's own song, from his Jukebox library (4m23s, light copy) |
+| `philippines.mp3` | Philippines — the founder's own song, from his Jukebox library (4m32s, light copy) |
+| `latin-casting.mp3` | Latin Casting — the founder's spoken Latin prayer, from his Jukebox library (2m07s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
