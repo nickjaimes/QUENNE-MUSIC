@@ -77,4 +77,7 @@
 | `keep-walking-forward.mp3` | Keep Walking Forward — the founder's own song, from his Jukebox library (3m27s, light copy) |
 | `pierce-the-storm.mp3` | Pierce The Storm — the founder's own song, from his Jukebox library (3m56s, light copy) |
 
+| `yokohama-glow.mp3` | Yokohama Glow — the founder's own song, from his Jukebox library (2m54s, light copy) |
+| `enoshima-train-ride.mp3` | Enoshima Train Ride — the founder's own song, from his Jukebox library (3m18s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
