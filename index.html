@@ -136,7 +136,7 @@
 </style>
 </head>
 <body>
-<a class="returnbar" href="https://nickjaimes.github.io/SG-UNIVERSITY/">&#8592; RETURN TO THE UNIVERSITY<br><span style="font-size:15px;">大学へ戻る</span></a>
+<a class="returnbar" style="display:none" href="https://nickjaimes.github.io/SG-UNIVERSITY/">&#8592; RETURN TO THE UNIVERSITY<br><span style="font-size:15px;">大学へ戻る</span></a>
 
   <main class="card">
     <div class="crest">🎵</div>
@@ -1079,7 +1079,7 @@
 <p class="foot">Songs you play are kept on this device and can play again without signal.<br>再生した曲はこの端末に保存され、電波がなくてももう一度聞けます。</p>
   </main>
 
-  <a class="returnbottom" href="https://nickjaimes.github.io/SG-UNIVERSITY/">&#8592; RETURN TO THE UNIVERSITY ・ 大学へ戻る</a>
+  <a class="returnbottom" style="display:none" href="https://nickjaimes.github.io/SG-UNIVERSITY/">&#8592; RETURN TO THE UNIVERSITY ・ 大学へ戻る</a>
 
   <div id="playerbar">
     <div id="pb-title">Tap a song to play &#9834;</div>
@@ -1314,5 +1314,11 @@
       });
     }
   </script>
+<script>
+// RETURN doors belong to the University opening only (Founder's ruling, Dec 26, 2026):
+// they appear when this page is opened from inside the University web app,
+// and stay hidden when the page is opened by its own QR code or any other door.
+(function(){var r=document.referrer||'';if(r.indexOf('SG-UNIVERSITY')>-1||r.indexOf('sg-web-app-university')>-1||r.indexOf('https://muse.ai/')===0){var els=document.querySelectorAll('.returnbar,.returnbottom');for(var i=0;i<els.length;i++){els[i].style.display='';}}})();
+</script>
 </body>
 </html>
