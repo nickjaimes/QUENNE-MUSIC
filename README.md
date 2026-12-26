@@ -56,4 +56,6 @@
 
 | `never-pass-away.mp3` | Never Pass Away — the founder's own song, from his Jukebox library (4m09s, light copy) |
 
+| `unseen-eternal.mp3` | Unseen Eternal — the founder's own song, from his Jukebox library (4m12s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
