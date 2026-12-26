@@ -87,4 +87,8 @@
 | `saturday-favorite-day.mp3` | Saturday Favorite Day — the founder's own song, from his Jukebox library (3m22s, light copy) |
 | `sense-of-wonder.mp3` | Sense of Wonder — the founder's own piece, from his Jukebox library (0m57s, light copy) |
 
+| `the-next-adventure.mp3` | The Next Adventure — the founder's own song, from his Jukebox library (4m03s, light copy) |
+| `sweetness-stayed.mp3` | Sweetness Stayed — the founder's own song, from his Jukebox library (3m45s, light copy) |
+| `salt-in-your-wake.mp3` | Salt in Your Wake — the founder's own song, from his Jukebox library (4m12s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
