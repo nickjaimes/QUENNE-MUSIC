@@ -114,4 +114,8 @@
 | `greener-pasture.mp3` | Greener Pasture — the founder's own song, from his Jukebox library (4m14s, light copy) |
 | `destiny.mp3` | Destiny — the founder's own song, from his Jukebox library (2m47s, light copy) |
 
+| `noryel.mp3` | Noryel — the founder's own song, from his Jukebox library (2m07s, light copy) |
+| `march-forward.mp3` | March Forward — the founder's own song, from his Jukebox library (4m04s, light copy) |
+| `rose-garden.mp3` | Rose Garden — the founder's own song, from his Jukebox library (3m48s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
