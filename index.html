@@ -68,7 +68,11 @@
     <div class="rule"></div>
     <p class="lede">Songs cooked by the SG AI BAND kitchen — sung by ACE-Step, hosted for the fleet's apps.</p>
 
-    <section class="song">
+    
+  <button id="playAllBtn" style="display:block;width:100%;margin:14px 0 8px;padding:18px 10px;font-size:1.25rem;font-weight:bold;background:#f2b134;color:#0b1e3a;border:none;border-radius:14px;cursor:pointer;">&#9654; PLAY ALL SONGS &mdash; ONE AFTER ANOTHER</button>
+  <button id="repeatBtn" style="display:block;width:100%;margin:0 0 8px;padding:18px 10px;font-size:1.25rem;font-weight:bold;background:#2fd4c4;color:#0b1e3a;border:none;border-radius:14px;cursor:pointer;">&#128257; REPEAT ALL &mdash; AGAIN AND AGAIN</button>
+  <p style="text-align:center;margin:4px 0 10px;">Or tap any song below to play just that one song.</p>
+<section class="song">
       <h2 style="color:#f2b134">The Seventh Day</h2>
       <audio controls preload="metadata" src="the-seventh-day.mp3"></audio>
     </section>
@@ -120,16 +124,44 @@
   </main>
 
   <script>
-    // Continuous play: when a song ends, the next one on the shelf begins.
+    // Three ways to listen: tap one song; PLAY ALL — one push, every song follows;
+    // REPEAT ALL — when the last song ends, the first one begins again.
     (function(){
       var players = Array.prototype.slice.call(document.querySelectorAll('audio'));
+      var btnAll = document.getElementById('playAllBtn');
+      var btnRep = document.getElementById('repeatBtn');
+      var playAll = false, repeat = false, chaining = false;
+      function setBtns(){
+        btnAll.innerHTML = (playAll && !repeat) ? '&#9632; STOP' : '&#9654; PLAY ALL SONGS &mdash; ONE AFTER ANOTHER';
+        btnRep.innerHTML = repeat ? '&#9632; STOP REPEAT' : '&#128257; REPEAT ALL &mdash; AGAIN AND AGAIN';
+      }
+      function stopAll(){
+        playAll = false; repeat = false;
+        players.forEach(function(q){ q.pause(); });
+        setBtns();
+      }
+      btnAll.addEventListener('click', function(){
+        if(playAll || repeat){ stopAll(); }
+        else { playAll = true; repeat = false; setBtns(); if(players[0]){ chaining = true; players[0].play(); } }
+      });
+      btnRep.addEventListener('click', function(){
+        if(repeat){ stopAll(); }
+        else { repeat = true; playAll = true; setBtns(); if(players[0]){ chaining = true; players[0].play(); } }
+      });
       players.forEach(function(p, i){
         p.addEventListener('play', function(){
           players.forEach(function(q){ if(q !== p && !q.paused){ q.pause(); } });
+          if(chaining){ chaining = false; }
+          else if(playAll || repeat){ playAll = false; repeat = false; setBtns(); }
         });
         p.addEventListener('ended', function(){
+          if(!playAll && !repeat){ return; }
           var next = players[i + 1];
+          chaining = true;
+          setTimeout(function(){ chaining = chaining; }, 10);
           if(next){ next.play(); next.scrollIntoView({block:'center', behavior:'smooth'}); }
+          else if(repeat){ players[0].play(); players[0].scrollIntoView({block:'center', behavior:'smooth'}); }
+          else { playAll = false; setBtns(); chaining = false; }
         });
       });
     })();
