@@ -134,4 +134,22 @@
 | `sea-of-tulips.mp3` | Sea of Tulips — the founder's own song, from his Jukebox library (2m45s, light copy) |
 | `aron-lang-mabuhi.mp3` | Aron Lang Mabuhi — the founder's own song, from his Jukebox library (4m27s, light copy) |
 
+| `christmas-cheers-team-ph.mp3` | Christmas Cheers, Team PH — the founder's own song, from his Jukebox library (3m29s, light copy) |
+| `genetic-tango.mp3` | Genetic Tango — the founder's own song, from his Jukebox library (2m12s, light copy) |
+| `half-a-century-strong.mp3` | Half a Century Strong — the founder's own song, from his Jukebox library (2m13s, light copy) |
+| `dear-my-body.mp3` | Dear My Body — the founder's own song, from his Jukebox library (3m10s, light copy) |
+| `snow-on-a-saturday.mp3` | Snow On A Saturday — the founder's own song, from his Jukebox library (3m12s, light copy) |
+| `one-stop-to-nakano.mp3` | One Stop to Nakano — the founder's own song, from his Jukebox library (2m31s, light copy) |
+| `bawal-magkasakit.mp3` | Bawal Magkasakit — the founder's own song, from his Jukebox library (3m42s, light copy) |
+| `snow-day-happiness.mp3` | Snow Day Happiness — the founder's own song, from his Jukebox library (2m59s, light copy) |
+| `white-bed-judgment-day.mp3` | White Bed Judgment Day — the founder's own song, from his Jukebox library (3m48s, light copy) |
+| `mellow-down.mp3` | Mellow Down — the founder's own song, from his Jukebox library (3m01s, light copy) |
+| `banlu-chidao.mp3` | 半路迟到 — the founder's own song, from his Jukebox library (2m55s, light copy) |
+| `wanderlust-heartbreak.mp3` | Wanderlust Heartbreak — the founder's own song, from his Jukebox library (1m35s, light copy) |
+| `break-this-cycle.mp3` | Break This Cycle — the founder's own song, from his Jukebox library (3m20s, light copy) |
+| `starlight-anchor.mp3` | Starlight Anchor — the founder's own song, from his Jukebox library (2m23s, light copy) |
+| `sabado-araw-ng-pahinga.mp3` | Sabado Araw ng Pahinga — the founder's own song, from his Jukebox library (3m27s, light copy) |
+| `neon-over-roppongi.mp3` | Neon Over Roppongi — the founder's own song, from his Jukebox library (3m43s, light copy) |
+| `roppongi-no-neon.mp3` | 六本木のネオン — the founder's own song, from his Jukebox library (2m17s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
