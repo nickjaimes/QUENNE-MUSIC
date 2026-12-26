@@ -71,4 +71,7 @@
 
 | `hands-held-high.mp3` | Hands Held High — the founder's own song, from his Jukebox library (4m03s, light copy) |
 
+| `mahal-kita-noon-pa-man.mp3` | Mahal Kita Noon Pa Man — the founder's own song, from his Jukebox library (2m48s, light copy) |
+| `after-the-storm.mp3` | After the Storm — the founder's own song, from his Jukebox library (5m10s, light copy) |
+
 © 2026 Nick Santiago · QUENNE Initiative · SAFEWAY GUARDIAN
